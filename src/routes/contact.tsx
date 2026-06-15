@@ -1,0 +1,143 @@
+import { createFileRoute } from "@tanstack/react-router";
+import { Section } from "@/components/section";
+import { BRAND } from "@/lib/brand";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
+import { useState } from "react";
+import { toast } from "sonner";
+import { z } from "zod";
+import { Globe, Mail, MessageCircle } from "lucide-react";
+
+const Schema = z.object({
+  name: z.string().trim().min(2).max(80),
+  email: z.string().trim().email().max(160),
+  message: z.string().trim().min(5).max(1000),
+});
+
+export const Route = createFileRoute("/contact")({
+  head: () => ({
+    meta: [
+      { title: "Contact — Dheeraj Tagde" },
+      { name: "description", content: "Reach Dheeraj on WhatsApp, email or social." },
+      { property: "og:title", content: "Contact" },
+      { property: "og:description", content: "Get in touch with Dheeraj Tagde." },
+    ],
+  }),
+  component: Contact,
+});
+
+function Contact() {
+  const [form, setForm] = useState({ name: "", email: "", message: "" });
+
+  function submit(e: React.FormEvent) {
+    e.preventDefault();
+    const r = Schema.safeParse(form);
+    if (!r.success) {
+      toast.error(r.error.issues[0].message);
+      return;
+    }
+    const text = `Hi Dheeraj, I'm ${form.name} (${form.email}).\n\n${form.message}`;
+    window.open(
+      `${BRAND.contact.whatsappUrl}?text=${encodeURIComponent(text)}`,
+      "_blank",
+    );
+    toast.success("Opening WhatsApp…");
+  }
+
+  return (
+    <div>
+      <Section eyebrow="Contact" title="Let's talk">
+        <div className="grid gap-2.5">
+          <ContactRow
+            icon={MessageCircle}
+            label="WhatsApp"
+            value={BRAND.contact.whatsapp}
+            href={BRAND.contact.whatsappUrl}
+          />
+          <ContactRow
+            icon={Mail}
+            label="Email"
+            value={BRAND.contact.email}
+            href={`mailto:${BRAND.contact.email}`}
+          />
+          <ContactRow
+            icon={Globe}
+            label="Website"
+            value={BRAND.contact.website.replace(/^https?:\/\//, "")}
+            href={BRAND.contact.website}
+          />
+        </div>
+
+        <div className="mt-5 grid grid-cols-4 gap-2">
+          {BRAND.socials.map((s) => (
+            <a
+              key={s.name}
+              href={s.url}
+              target="_blank"
+              rel="noreferrer"
+              className="surface grid place-items-center px-2 py-3 text-[11px] font-medium transition hover:shadow-elevated tap-highlight-none"
+            >
+              {s.name}
+            </a>
+          ))}
+        </div>
+      </Section>
+
+      <Section title="Direct inquiry">
+        <form onSubmit={submit} className="surface space-y-3 p-4">
+          <Input
+            value={form.name}
+            onChange={(e) => setForm({ ...form, name: e.target.value })}
+            placeholder="Your name"
+          />
+          <Input
+            type="email"
+            value={form.email}
+            onChange={(e) => setForm({ ...form, email: e.target.value })}
+            placeholder="you@example.com"
+          />
+          <Textarea
+            value={form.message}
+            onChange={(e) => setForm({ ...form, message: e.target.value })}
+            placeholder="What's on your mind?"
+            rows={4}
+            className="resize-none"
+          />
+          <Button type="submit" className="h-11 w-full rounded-xl">
+            Send
+          </Button>
+        </form>
+      </Section>
+    </div>
+  );
+}
+
+function ContactRow({
+  icon: Icon,
+  label,
+  value,
+  href,
+}: {
+  icon: React.ElementType;
+  label: string;
+  value: string;
+  href: string;
+}) {
+  return (
+    <a
+      href={href}
+      target="_blank"
+      rel="noreferrer"
+      className="surface flex items-center gap-3 p-3.5 transition hover:shadow-elevated tap-highlight-none"
+    >
+      <div className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-primary/10 text-primary">
+        <Icon className="h-5 w-5" />
+      </div>
+      <div className="min-w-0">
+        <div className="text-[11px] uppercase tracking-wider text-muted-foreground">{label}</div>
+        <div className="truncate text-sm font-semibold">{value}</div>
+      </div>
+    </a>
+  );
+}
