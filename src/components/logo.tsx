@@ -1,0 +1,16 @@
+import { cn } from "@/lib/utils";
+
+export function Logo({ className, size = 36 }: { className?: string; size?: number }) {
+  return (
+    <div
+      className={cn(
+        "grid place-items-center rounded-xl bg-primary text-primary-foreground font-bold tracking-tight",
+        className,
+      )}
+      style={{ width: size, height: size, fontSize: size * 0.42 }}
+      aria-label="Dheeraj Tagde"
+    >
+      DT
+    </div>
+  );
+}
