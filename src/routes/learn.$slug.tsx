@@ -76,7 +76,7 @@ function ArticlePage() {
           </Button>
         </div>
         <div className="prose prose-sm mt-6 max-w-none">
-          {article.body.map((p, i) => (
+          {article.body.map((p: string, i: number) => (
             <p key={i} className="mb-4 text-[15px] leading-relaxed text-foreground">
               {p}
             </p>
