@@ -118,7 +118,7 @@ function ChatThreadPage() {
             return (
               <Message key={m.id} from={m.role === "user" ? "user" : "assistant"}>
                 {m.role === "assistant" ? (
-                  <MessageContent variant="flat">
+                  <MessageContent>
                     <MessageResponse>{text}</MessageResponse>
                   </MessageContent>
                 ) : (
@@ -129,7 +129,7 @@ function ChatThreadPage() {
           })}
           {status === "submitted" && (
             <Message from="assistant">
-              <MessageContent variant="flat">
+              <MessageContent>
                 <Shimmer>Thinking…</Shimmer>
               </MessageContent>
             </Message>
