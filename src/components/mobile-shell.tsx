@@ -3,6 +3,7 @@ import { Home, Sparkles, BookOpen, MessageSquare, LayoutGrid, Moon, Sun } from "
 import { useEffect, useState, type ReactNode } from "react";
 import { Logo } from "./logo";
 import { cn } from "@/lib/utils";
+import { Toaster } from "@/components/ui/sonner";
 
 const TABS = [
   { to: "/", label: "Home", icon: Home },
@@ -93,6 +94,7 @@ export function MobileShell({ children }: { children: ReactNode }) {
           </ul>
         </nav>
       )}
+      <Toaster position="top-center" />
     </div>
   );
 }
