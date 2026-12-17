@@ -231,7 +231,7 @@ function Home() {
             </Link>
           }
         >
-          <ul className="-mx-4 flex snap-x gap-3 overflow-x-auto px-4 pb-4 pt-1 no-scrollbar sm:-mx-6 sm:px-6 lg:mx-0 lg:grid lg:grid-cols-6 lg:overflow-visible lg:px-0">
+          <ul className="-mx-4 flex snap-x scroll-px-4 gap-3 overflow-x-auto px-4 pb-4 pt-1 no-scrollbar sm:-mx-6 sm:scroll-px-6 sm:px-6 lg:mx-0 lg:grid lg:grid-cols-6 lg:overflow-visible lg:px-0">
             {STORE_APPS.map((app) => (
               <li key={app.id} className="w-24 shrink-0 snap-start lg:w-auto">
                 <a
@@ -276,7 +276,7 @@ function Home() {
           </Link>
         }
       >
-        <ul className="-mx-4 flex snap-x gap-3 overflow-x-auto px-4 pb-4 pt-1 no-scrollbar sm:-mx-6 sm:px-6 lg:mx-0 lg:grid lg:grid-cols-3 lg:overflow-visible lg:px-0 xl:grid-cols-5">
+        <ul className="-mx-4 flex snap-x scroll-px-4 gap-3 overflow-x-auto px-4 pb-4 pt-1 no-scrollbar sm:-mx-6 sm:scroll-px-6 sm:px-6 lg:mx-0 lg:grid lg:grid-cols-3 lg:overflow-visible lg:px-0 xl:grid-cols-5">
           {VIDEO_REVIEWS.map((v) => (
             <li key={v.id} className="w-64 shrink-0 snap-start lg:w-auto">
               <a
