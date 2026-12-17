@@ -21,5 +21,8 @@ export const BRAND = {
     mapUrl:
       "https://www.google.com/maps/dir/?api=1&destination=Ayodhya+Nagar+Bhopal+Madhya+Pradesh",
   },
-  socials: [] as { name: string; url: string }[],
+  socials: [
+    { name: "Instagram", url: "https://www.instagram.com/xenaraadi" },
+    { name: "LinkedIn", url: "https://www.linkedin.com/in/dheeraj-tagde-18b0a4250/" },
+  ] as { name: string; url: string }[],
 };

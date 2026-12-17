@@ -78,7 +78,7 @@ function Contact() {
           />
         </div>
 
-        {BRAND.socials.length > 0 && <div className="mt-5 grid grid-cols-4 gap-2">
+        {BRAND.socials.length > 0 && <div className="mt-5 grid grid-cols-2 gap-2">
           {BRAND.socials.map((s) => (
             <a
               key={s.name}
