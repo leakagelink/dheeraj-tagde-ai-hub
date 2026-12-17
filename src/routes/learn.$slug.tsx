@@ -7,6 +7,14 @@ import { readLocal, writeLocal } from "@/lib/storage";
 import { ArrowLeft, Bookmark, BookmarkCheck, Clock } from "lucide-react";
 
 export const Route = createFileRoute("/learn/$slug")({
+  loader: ({ params }) => {
+    const article = ARTICLES.find((a) => a.slug === params.slug);
+    if (!article) throw notFound();
+    return { article };
+  },
+  notFoundComponent: () => (
+    <div className="p-6 text-center text-sm text-muted-foreground">Article not found.</div>
+  ),
   head: ({ params }) => {
     const a = ARTICLES.find((x) => x.slug === params.slug);
     return {
@@ -18,14 +26,6 @@ export const Route = createFileRoute("/learn/$slug")({
       ],
     };
   },
-  loader: ({ params }) => {
-    const article = ARTICLES.find((a) => a.slug === params.slug);
-    if (!article) throw notFound();
-    return { article };
-  },
-  notFoundComponent: () => (
-    <div className="p-6 text-center text-sm text-muted-foreground">Article not found.</div>
-  ),
   component: ArticlePage,
 });
 

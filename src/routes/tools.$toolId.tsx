@@ -11,6 +11,14 @@ import { ArrowLeft, Bookmark, Copy, Loader2, Sparkles } from "lucide-react";
 import { toast } from "sonner";
 
 export const Route = createFileRoute("/tools/$toolId")({
+  loader: ({ params }) => {
+    const tool = AI_TOOLS.find((t) => t.id === params.toolId);
+    if (!tool) throw notFound();
+    return { tool };
+  },
+  notFoundComponent: () => (
+    <div className="p-6 text-center text-sm text-muted-foreground">Tool not found.</div>
+  ),
   head: ({ params }) => {
     const tool = AI_TOOLS.find((t) => t.id === params.toolId);
     const title = tool ? `${tool.name} — Dheeraj Tagde` : "AI Tool";
@@ -23,14 +31,6 @@ export const Route = createFileRoute("/tools/$toolId")({
       ],
     };
   },
-  loader: ({ params }) => {
-    const tool = AI_TOOLS.find((t) => t.id === params.toolId);
-    if (!tool) throw notFound();
-    return { tool };
-  },
-  notFoundComponent: () => (
-    <div className="p-6 text-center text-sm text-muted-foreground">Tool not found.</div>
-  ),
   component: ToolPage,
 });
 
