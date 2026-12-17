@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { SERVICES } from "@/lib/data";
+import { SEO_PACKAGES } from "@/lib/socilet";
 import { Section } from "@/components/section";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -20,7 +21,7 @@ export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
       { title: "Services — Dheeraj Tagde" },
-      { name: "description", content: "AI automation, custom AI tools, websites, mobile apps and more." },
+      { name: "description", content: "Websites, mobile apps, AI solutions, Laravel & PHP, SEO and digital marketing — all with zero advance payment." },
       { property: "og:title", content: "Services" },
       { property: "og:description", content: "What I build for clients." },
     ],
@@ -49,6 +50,12 @@ function Services() {
   return (
     <div>
       <Section eyebrow="Services" title="Pick what you need">
+        <div className="mb-4 rounded-2xl bg-primary/10 p-4 text-sm">
+          <div className="font-semibold text-primary">₹0 advance on every project</div>
+          <p className="mt-1 text-xs text-foreground/80">
+            Socilet builds first. You review the finished work and pay only after you approve it.
+          </p>
+        </div>
         <div className="grid gap-3">
           {SERVICES.map((s) => (
             <button
@@ -65,9 +72,9 @@ function Services() {
                 </div>
                 <div className="shrink-0 text-right">
                   <div className="text-[10px] uppercase tracking-wider text-muted-foreground">
-                    From
+                    {s.startingAt ? "From" : "Price"}
                   </div>
-                  <div className="font-bold text-primary">{s.startingAt}</div>
+                  <div className="font-bold text-primary">{s.startingAt ?? "On quote"}</div>
                 </div>
               </div>
               <ul className="mt-3 grid gap-1.5">
@@ -78,6 +85,38 @@ function Services() {
                 ))}
               </ul>
             </button>
+          ))}
+        </div>
+      </Section>
+
+      <Section title="SEO backlink packages">
+        <div className="grid gap-3">
+          {SEO_PACKAGES.map((p) => (
+            <div key={p.id} className={`surface p-4 ${p.popular ? "ring-2 ring-primary" : ""}`}>
+              <div className="flex items-start justify-between gap-3">
+                <div className="min-w-0">
+                  <div className="font-semibold leading-snug">
+                    {p.name}
+                    {p.popular && (
+                      <span className="ml-2 rounded-full bg-primary px-2 py-0.5 text-[10px] font-semibold text-primary-foreground">
+                        Most popular
+                      </span>
+                    )}
+                  </div>
+                  <p className="mt-1 text-xs text-muted-foreground">
+                    {p.links} · {p.delivery} delivery
+                  </p>
+                </div>
+                <div className="shrink-0 font-bold text-primary">{p.price}</div>
+              </div>
+              <ul className="mt-3 grid gap-1.5">
+                {p.features.map((f) => (
+                  <li key={f} className="flex items-center gap-2 text-xs text-foreground/80">
+                    <Check className="h-3.5 w-3.5 text-primary" /> {f}
+                  </li>
+                ))}
+              </ul>
+            </div>
           ))}
         </div>
       </Section>

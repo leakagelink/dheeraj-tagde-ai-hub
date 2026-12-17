@@ -1,115 +1,273 @@
 export type Project = {
   id: string;
   title: string;
-  category: "Mobile App" | "Website" | "AI Project" | "Automation";
+  category: "Mobile App" | "Software" | "Website" | "AI Project" | "Automation";
   summary: string;
   tech: string[];
-  result: string;
+  result?: string;
+  url?: string;
 };
+
+const play = (id: string) => `https://play.google.com/store/apps/details?id=${id}`;
 
 export const PROJECTS: Project[] = [
   {
-    id: "socilet",
-    title: "Socilet — Social Growth Platform",
-    category: "AI Project",
-    summary:
-      "AI-powered social media growth platform helping creators schedule, analyze and grow with zero guesswork.",
-    tech: ["Next.js", "OpenAI", "Postgres", "Stripe"],
-    result: "12k+ active creators in first 6 months.",
-  },
-  {
-    id: "lendwise",
-    title: "LendWise — Loan Automation",
-    category: "Automation",
-    summary:
-      "End-to-end loan origination workflow with KYC, scoring and document AI — replaced a 5-person ops team.",
-    tech: ["n8n", "OpenAI", "Supabase", "Twilio"],
-    result: "Reduced approval time from 3 days to 14 minutes.",
-  },
-  {
-    id: "halova",
-    title: "Halova Studio — Boutique Website",
-    category: "Website",
-    summary:
-      "Editorial e-commerce experience with custom CMS, AI product descriptions and motion-led storytelling.",
-    tech: ["Next.js", "Shopify", "GSAP"],
-    result: "3.2x conversion vs. previous Shopify theme.",
-  },
-  {
-    id: "fittrack",
-    title: "FitTrack — Coach App",
+    id: "mt5-trading",
+    title: "MetaTrader 5 Style Trading App & Manager",
     category: "Mobile App",
     summary:
-      "Cross-platform coaching app with AI workout planning, habit streaks and payments built in.",
-    tech: ["React Native", "Expo", "Firebase"],
-    result: "4.8★ rating · 25k installs in launch quarter.",
+      "Trading app with live charts, one-tap order execution, watchlists, wallet and a manager panel for brokers to manage clients, accounts and deposits. Independent demo, not an official MetaTrader product.",
+    tech: ["Live charts", "Manager panel", "Wallet", "P&L reports"],
   },
   {
-    id: "inboxiq",
-    title: "InboxIQ — Sales AI Agent",
-    category: "AI Project",
+    id: "erp-saas",
+    title: "ERP SaaS Platform",
+    category: "Software",
     summary:
-      "Autonomous email agent that replies, qualifies and books meetings inside the founder's calendar.",
-    tech: ["AI SDK", "Gmail API", "Cal.com"],
-    result: "47 booked demos in month one for a B2B SaaS client.",
+      "All-in-one business ERP — inventory, billing, HR, accounts, purchase and sales with multi-branch support, GST-ready invoicing and live dashboards.",
+    tech: ["Inventory", "GST billing", "HR & payroll", "Multi-branch"],
   },
   {
-    id: "pulsehr",
-    title: "PulseHR — Internal Tool",
-    category: "Automation",
+    id: "jewellery-erp",
+    title: "Custom Jewellery ERP",
+    category: "Software",
     summary:
-      "Slack-native HR ops automation: PTO, onboarding flows, document signing and AI summaries.",
-    tech: ["Slack", "Make.com", "DocuSeal"],
-    result: "Saved ~22 hours/week across HR + ops.",
+      "ERP for a jewellery retail and wholesale business: POS billing, store-wise inventory, godown transfers, GST reports, returns and a customer portal.",
+    tech: ["POS billing", "Inventory", "GST reports", "Customer portal"],
+    result: "Delivered as a zero advance payment project.",
+    url: "https://socilet.in/case-studies/jewellery-erp",
   },
+  {
+    id: "banking-crm",
+    title: "Banking CRM",
+    category: "Software",
+    summary:
+      "CRM for banks, NBFCs and finance companies — lead tracking, loan pipeline, KYC workflows, agent management and real-time reporting.",
+    tech: ["Lead pipeline", "KYC workflow", "DSA tracking", "Audit logs"],
+  },
+  {
+    id: "martigo",
+    title: "Martigo Grocery Delivery App",
+    category: "Mobile App",
+    summary:
+      "Quick-commerce grocery platform with three apps: customer ordering, delivery rider and vendor store panel. Built in English and Hindi.",
+    tech: ["Customer app", "Rider app", "Vendor app", "Order tracking"],
+  },
+  {
+    id: "chartsikho",
+    title: "ChartSikho Stock Market Learning App",
+    category: "Mobile App",
+    summary:
+      "Education app with live classes, webinars, recorded courses and PDF eBooks, membership plans, referral program and English/Hindi switch.",
+    tech: ["Live classes", "Courses", "eBooks", "Bilingual"],
+  },
+  {
+    id: "dsa-loan",
+    title: "DSA Loan App",
+    category: "Mobile App",
+    summary:
+      "App for DSA loan agents — lead capture, customer documents and KYC, loan status tracking and commission payouts in one place.",
+    tech: ["Lead capture", "KYC", "Loan tracking", "Payouts"],
+  },
+  {
+    id: "dsa-loan-pro",
+    title: "DSA Business Loan App",
+    category: "Mobile App",
+    summary:
+      "Advanced business-loan DSA app with multi-lender support, eligibility checks, team management and partner performance dashboards.",
+    tech: ["Multi-lender", "Eligibility check", "Team management"],
+  },
+  {
+    id: "tradevirt",
+    title: "TradeVirt: Paper Trading",
+    category: "Mobile App",
+    summary:
+      "Practice stock & crypto trading with virtual money. Build portfolios and test strategies without risking a rupee.",
+    tech: ["Android", "Finance"],
+    result: "1K+ downloads on Google Play",
+    url: play("online.tradevirt.app"),
+  },
+  {
+    id: "talkora",
+    title: "Talkora: Chat & Video Calls",
+    category: "Mobile App",
+    summary: "Social app to discover people, connect one-on-one and talk over chat, voice and video calls.",
+    tech: ["Android", "Social"],
+    result: "1K+ downloads on Google Play",
+    url: play("in.talkora.app"),
+  },
+  {
+    id: "noir-files",
+    title: "Noir Files: Detective Game",
+    category: "Mobile App",
+    summary: "Crime investigation game where you find clues, interrogate suspects and catch killers.",
+    tech: ["Android", "Game"],
+    result: "100+ downloads on Google Play",
+    url: play("com.noir.files.game"),
+  },
+  {
+    id: "hello-aisha",
+    title: "Hello Aisha: Real Human Chat",
+    category: "Mobile App",
+    summary: "A real-human chat app — no bots, just genuine one-on-one conversations.",
+    tech: ["Android", "Social"],
+    result: "100+ downloads on Google Play",
+    url: play("online.helloaisha.app"),
+  },
+  {
+    id: "synctogether",
+    title: "SyncTogether: Watch Party",
+    category: "Mobile App",
+    summary: "Private shared rooms to watch YouTube together, share music queues, study with your group and chat in real time.",
+    tech: ["Android", "Entertainment"],
+    result: "50+ downloads on Google Play",
+    url: play("com.synctogether.com"),
+  },
+  {
+    id: "recorded-fear",
+    title: "Recorded Fear: Ghost Hunt Horror",
+    category: "Mobile App",
+    summary: "Hunt ghosts across 50 spooky levels with night vision, hidden clues and jump scares.",
+    tech: ["Android", "Game"],
+    result: "10+ downloads on Google Play",
+    url: play("com.recordedfear.app"),
+  },
+  {
+    id: "quickdial",
+    title: "QuickDial Ahilyanagar: Local Services",
+    category: "Mobile App",
+    summary: "Local services directory — find electricians, plumbers, AC repair and movers, and contact them by phone or WhatsApp.",
+    tech: ["Android", "Business"],
+    result: "10+ downloads on Google Play",
+    url: play("com.dialquickahilyanagar.com"),
+  },
+  {
+    id: "school-erp",
+    title: "Multi-branch School ERP",
+    category: "Software",
+    summary: "Single ERP with role-based access for admin, teachers, accountants and parents, replacing separate Excel files across 4 branches.",
+    tech: ["Laravel 11", "MySQL", "Blade"],
+    result: "Fee collection time cut by 70% · 2,800 parents onboarded",
+  },
+  {
+    id: "real-estate-crm",
+    title: "Real Estate CRM & Lead Router",
+    category: "Software",
+    summary: "Automatic lead capture from 6 ad channels, round-robin assignment and WhatsApp follow-up reminders.",
+    tech: ["Laravel", "Redis Queues", "WhatsApp API"],
+    result: "Lead response under 3 minutes · 38% more site visits booked",
+  },
+  {
+    id: "b2b-portal",
+    title: "B2B Wholesale Ordering Portal",
+    category: "Software",
+    summary: "Dealer login with tiered price lists, credit limits, GST invoices and order tracking.",
+    tech: ["Laravel", "MySQL", "Razorpay"],
+    result: "Order errors down 90% · 400+ dealers onboarded",
+  },
+  {
+    id: "clinic",
+    title: "Clinic Appointment & Billing System",
+    category: "Software",
+    summary: "Slot-based booking, digital prescriptions, billing and daily collection reports.",
+    tech: ["PHP 8", "MySQL", "SMS Gateway"],
+    result: "Waiting time down 45% · 9,000+ appointments handled",
+  },
+  {
+    id: "lms",
+    title: "Coaching Institute LMS",
+    category: "Software",
+    summary: "Batch-wise LMS with secured video access, test series, results and fee payments.",
+    tech: ["Laravel", "Cloudinary", "Razorpay"],
+    result: "1,600 students enrolled · fees collected 100% online",
+  },
+  ...(
+    [
+      ["AI Mehendi", "aimehendi.in", "AI Project", "AI & automation product"],
+      ["Image Utility", "imageutility.in", "AI Project", "AI & automation product"],
+      ["AI Automation Tools", "aiautomationtools.in", "AI Project", "AI & automation product"],
+      ["Blog Automation Pro", "blogautomationpro.in", "Automation", "Blog automation product"],
+      ["AI Se Seekho", "aiseseekho.in", "Automation", "Automated blogging site"],
+      ["Health and Ayurveda Tips", "healthandayurvedatips.com", "Automation", "Automated blogging site"],
+      ["Loan Salahkaar", "loansalahkaar.com", "Automation", "Automated blogging site"],
+      ["AoneFX", "aonefx.in", "Website", "Trading platform website"],
+      ["Grow FX Trade", "growfxtrade.com", "Website", "Trading platform website"],
+      ["Tradixo FX", "tradixofx.com", "Website", "Trading platform website"],
+      ["VaultIQ", "vaultiq.in", "Website", "Trading platform website"],
+      ["KB Global Multicommodities", "kbglobalmulticommodities.com", "Website", "Business website"],
+      ["KB Global Fincon", "kbglobalfincon.com", "Website", "Business website"],
+      ["Easy Finance Wale", "easyfinancewale.com", "Website", "Business website"],
+      ["Global Career 365", "globalcareer365.in", "Website", "Business website"],
+      ["Nexovation", "nexovation.in", "Website", "Business website"],
+      ["Devaxi", "devaxi.in", "Website", "Business website"],
+      ["DigiGuest", "digiguest.co.in", "Website", "Business website"],
+      ["Karnataka Ginger", "karnatakagingerintr.in", "Website", "Business website"],
+      ["Navbharat Fertilizer", "navbharatfertilizer.com", "Website", "Business website"],
+      ["GigMint", "gigmint.online", "Website", "Social media & MLM platform"],
+      ["ShareBuzz", "sharebuzz.fun", "Website", "Social media & MLM platform"],
+      ["Kids Bundle", "kidsbundle.xyz", "Website", "Landing page"],
+      ["AI Student Access", "aistudentaccessprogram.in", "Website", "Landing page"],
+      ["Build My Biz Online", "buildmybizonline.in", "Website", "Landing page"],
+      ["100 Business Ideas", "100businessideas.in", "Website", "Landing page"],
+    ] as const
+  ).map(
+    ([title, domain, category, summary]): Project => ({
+      id: domain,
+      title,
+      category,
+      summary: `${summary} · ${domain}`,
+      tech: [],
+      url: `https://${domain}/`,
+    }),
+  ),
 ];
 
 export type Testimonial = {
   id: string;
   name: string;
   role: string;
-  rating: number;
   quote: string;
-  type: "text" | "video";
 };
 
 export const TESTIMONIALS: Testimonial[] = [
   {
     id: "t1",
-    name: "Ankit Sharma",
-    role: "Founder, GrowthLeaf",
-    rating: 5,
+    name: "Rajesh Kumar",
+    role: "CEO, TechSolutions — USA",
     quote:
-      "Dheeraj is the rare builder who ships. Our AI workflow went from idea to production in nine days — and it just works.",
-    type: "text",
+      "Their zero advance payment website development model gave us complete confidence. Socilet delivered a custom website for our startup that exceeded expectations — and we only paid after delivery.",
   },
   {
     id: "t2",
-    name: "Priya Menon",
-    role: "Head of Ops, Lendwise",
-    rating: 5,
+    name: "Priya Sharma",
+    role: "Founder, StyleHub — UK",
     quote:
-      "He replaced a whole spreadsheet jungle with one elegant automation. Our team finally trusts the numbers.",
-    type: "text",
+      "I was skeptical about the work first, pay later web design model, but Socilet proved their commitment. Our e-commerce website is performing brilliantly with great SEO optimization!",
   },
   {
     id: "t3",
-    name: "Marcus Lee",
-    role: "Director, Halova Studio",
-    rating: 5,
+    name: "Amit Patel",
+    role: "Marketing Director, FoodDelight — Canada",
     quote:
-      "The site looks like a museum and converts like a sales page. Best collaboration we've had in years.",
-    type: "video",
+      "We hired Socilet for mobile app development with no upfront cost. The React Native app they built for our restaurant is flawless. Perfect for startups with budget constraints.",
   },
   {
     id: "t4",
-    name: "Sara Iqbal",
-    role: "Indie Founder",
-    rating: 5,
+    name: "Sunita Verma",
+    role: "Owner, Beauty Salon — Australia",
     quote:
-      "Pragmatic, fast and brutally clear. He told me what to cut — that's the consultant I'd been looking for.",
-    type: "text",
+      "Socilet's Google business listing optimization service and local SEO transformed our online presence. More customers found our salon within weeks. Their no advance payment model is truly risk-free.",
   },
+];
+
+export type VideoReview = { id: string; title: string };
+
+export const VIDEO_REVIEWS: VideoReview[] = [
+  { id: "g57bSleJEEY", title: "Zero advance website development" },
+  { id: "_8s-7gSdT5E", title: "App development with no upfront cost" },
+  { id: "4oogYX-_a38", title: "Custom website design for a startup" },
+  { id: "Rz6PVUtVYks", title: "Pay after delivery web design" },
+  { id: "_A-NDWDF9aE", title: "Risk-free website development" },
 ];
 
 export type Article = {
@@ -215,64 +373,84 @@ export const ARTICLES: Article[] = [
 export type Service = {
   id: string;
   title: string;
-  startingAt: string;
+  startingAt?: string;
   description: string;
   deliverables: string[];
 };
 
 export const SERVICES: Service[] = [
   {
-    id: "ai-automation",
-    title: "AI Automation Development",
-    startingAt: "$1,500",
-    description: "End-to-end AI workflows that replace repetitive ops work.",
-    deliverables: ["Discovery & process mapping", "Custom AI pipeline", "Dashboards & monitoring", "30-day support"],
-  },
-  {
-    id: "custom-ai-tools",
-    title: "Custom AI Tools",
-    startingAt: "$900",
-    description: "Internal tools and SaaS micro-products powered by GPT, Claude or Gemini.",
-    deliverables: ["Spec & UX", "Tool + admin panel", "Auth & billing", "Source code handover"],
-  },
-  {
     id: "website-dev",
     title: "Website Development",
-    startingAt: "$1,200",
-    description: "Conversion-focused marketing sites with editorial polish.",
-    deliverables: ["Brand & content audit", "Custom design", "CMS setup", "SEO & analytics"],
+    startingAt: "₹15,000",
+    description: "Custom, ecommerce and redesign projects with React, Laravel/PHP and WordPress.",
+    deliverables: ["Custom design", "Responsive layout", "SEO optimized", "Fast loading"],
   },
   {
     id: "mobile-app",
     title: "Mobile App Development",
-    startingAt: "$4,500",
-    description: "iOS & Android apps with React Native — from MVP to App Store.",
-    deliverables: ["MVP scoping", "Design + build", "Store submission", "Post-launch sprint"],
+    description: "Native and cross-platform iOS & Android apps with React Native and Flutter.",
+    deliverables: ["Native & cross-platform", "User-friendly UI", "Performance optimized", "Ongoing support"],
   },
   {
-    id: "wordpress",
-    title: "WordPress Development",
-    startingAt: "$600",
-    description: "Fast, secure WordPress sites for founders who need to ship today.",
-    deliverables: ["Theme/build", "Page builder setup", "Performance tuning", "Training session"],
+    id: "ai-solutions",
+    title: "AI Solutions & Automation",
+    description: "AI spokesperson videos, custom AI chatbots and business process automation.",
+    deliverables: ["AI spokesperson", "Custom AI chatbots", "Business automation", "Multiple languages"],
   },
   {
-    id: "business-automation",
-    title: "Business Automation Solutions",
-    startingAt: "$800",
-    description: "Glue your tools together: CRM, billing, support, comms.",
-    deliverables: ["Audit", "Workflow build (n8n/Make)", "Docs & SOPs", "Team handover"],
+    id: "laravel-php",
+    title: "Laravel & PHP Development",
+    startingAt: "₹18,000",
+    description: "CRMs, ERPs, booking portals, marketplaces and SaaS dashboards. Legacy PHP fixes from ₹8,000.",
+    deliverables: [
+      "Full source code with Git access",
+      "Admin panel with roles & permissions",
+      "Deployment & SSL setup",
+      "30 days free bug-fix support",
+    ],
+  },
+  {
+    id: "business-listing",
+    title: "Business Profile Listing",
+    description: "Get listed across major platforms to boost local visibility and reach.",
+    deliverables: ["Google Business optimization", "Local directories", "Social platforms", "Review management"],
+  },
+  {
+    id: "seo-backlinks",
+    title: "SEO & Backlinks",
+    startingAt: "₹8,384",
+    description: "Tier 1 and Tier 2 backlink packages with white hat link building.",
+    deliverables: ["Tier 1 & Tier 2 backlinks", "Drip-feed strategy", "E-E-A-T authority links", "Monthly reports"],
+  },
+  {
+    id: "digital-marketing",
+    title: "Digital Marketing & Social Media",
+    description: "Social media management, Google Ads and SEO content marketing.",
+    deliverables: ["Profile optimization", "Custom content creation", "Content calendar & scheduling", "Google Ads PPC"],
   },
 ];
 
 export type Resource = {
   id: string;
   title: string;
-  type: "Prompt" | "Template" | "Checklist" | "Tool";
+  type: "Prompt" | "Template" | "Checklist" | "Tool" | "Guide";
   description: string;
+  url?: string;
 };
 
+const guide = (slug: string) => `https://socilet.com/guides/${slug}`;
+
 export const RESOURCES: Resource[] = [
+  { id: "g1", title: "Zero advance payment explained", type: "Guide", description: "How the work-first, pay-later process works step by step and who it suits.", url: guide("zero-advance-payment-web-development") },
+  { id: "g2", title: "How to choose a web development agency", type: "Guide", description: "Freelancer vs agency, what to verify, red flags, costs and safe payment terms.", url: guide("how-to-choose-a-web-development-agency") },
+  { id: "g3", title: "Website build timeline", type: "Guide", description: "Realistic timelines by project type, plus what causes delays.", url: guide("how-long-does-it-take-to-build-a-website") },
+  { id: "g4", title: "SEO checklist for new websites", type: "Guide", description: "Indexing, metadata, speed, internal links and the first 30 days after launch.", url: guide("seo-checklist-for-new-websites") },
+  { id: "g5", title: "AI chatbot for small business", type: "Guide", description: "Where a chatbot actually helps, what it costs and mistakes to avoid.", url: guide("ai-chatbot-for-small-business") },
+  { id: "g6", title: "Website redesign checklist", type: "Guide", description: "Protect SEO with redirects, what to test before launch and what to monitor after.", url: guide("website-redesign-checklist") },
+  { id: "g7", title: "Website maintenance cost", type: "Guide", description: "What hosting, updates, security and backups cost per month.", url: guide("website-maintenance-cost") },
+  { id: "g8", title: "Small business marketing budget", type: "Guide", description: "How to split spend across SEO, ads and content, and what to cut first.", url: guide("small-business-digital-marketing-budget") },
+  { id: "g9", title: "Web developer hourly rates", type: "Guide", description: "Rates by experience and region, and when fixed price beats hourly.", url: guide("how-much-do-web-developers-charge-per-hour") },
   { id: "r1", title: "Founder cold-email starter pack", type: "Prompt", description: "12 prompts I use to write outbound that actually replies." },
   { id: "r2", title: "AI workflow audit checklist", type: "Checklist", description: "37 questions before you automate anything in your business." },
   { id: "r3", title: "Landing page brief template", type: "Template", description: "The exact doc I send clients before a design kickoff." },

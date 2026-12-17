@@ -7,7 +7,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { useState } from "react";
 import { toast } from "sonner";
 import { z } from "zod";
-import { Globe, Mail, MessageCircle } from "lucide-react";
+import { Globe, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 
 const Schema = z.object({
   name: z.string().trim().min(2).max(80),
@@ -19,7 +19,7 @@ export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
       { title: "Contact — Dheeraj Tagde" },
-      { name: "description", content: "Reach Dheeraj on WhatsApp, email or social." },
+      { name: "description", content: "Reach Dheeraj Tagde and Socilet on WhatsApp, phone or email. Office in Bhopal, India." },
       { property: "og:title", content: "Contact" },
       { property: "og:description", content: "Get in touch with Dheeraj Tagde." },
     ],
@@ -62,14 +62,23 @@ function Contact() {
             href={`mailto:${BRAND.contact.email}`}
           />
           <ContactRow
-            icon={Globe}
-            label="Website"
-            value={BRAND.contact.website.replace(/^https?:\/\//, "")}
-            href={BRAND.contact.website}
+            icon={Phone}
+            label="Call"
+            value={BRAND.contact.phone}
+            href={BRAND.contact.phoneUrl}
+          />
+          {BRAND.contact.websites.map((w) => (
+            <ContactRow key={w.url} icon={Globe} label="Website" value={w.label} href={w.url} />
+          ))}
+          <ContactRow
+            icon={MapPin}
+            label="Office"
+            value={BRAND.contact.location}
+            href={BRAND.contact.mapUrl}
           />
         </div>
 
-        <div className="mt-5 grid grid-cols-4 gap-2">
+        {BRAND.socials.length > 0 && <div className="mt-5 grid grid-cols-4 gap-2">
           {BRAND.socials.map((s) => (
             <a
               key={s.name}
@@ -81,7 +90,7 @@ function Contact() {
               {s.name}
             </a>
           ))}
-        </div>
+        </div>}
       </Section>
 
       <Section title="Direct inquiry">

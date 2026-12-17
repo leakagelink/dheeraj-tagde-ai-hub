@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import { BRAND } from "@/lib/brand";
 import { PROJECTS, TESTIMONIALS } from "@/lib/data";
 import portrait from "@/assets/dheeraj-portrait.jpg";
-import { ArrowRight, Briefcase, MessageCircle, Star, Quote } from "lucide-react";
+import { ArrowRight, Briefcase, MessageCircle, Quote, ShieldCheck } from "lucide-react";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -14,7 +14,7 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Personal app of Dheeraj Tagde. Build AI tools, learn automation, browse portfolio and book consulting.",
+          "Dheeraj Tagde, Founder & CEO of Socilet. Zero advance web & app development, AI tools, portfolio and consulting.",
       },
       { property: "og:title", content: "Dheeraj Tagde — AI Automation & Vibe Coding Expert" },
       {
@@ -78,7 +78,7 @@ function Home() {
                 {BRAND.tagline}
               </h1>
               <p className="mt-1 text-xs text-muted-foreground leading-snug">
-                Founder of Socilet · I build AI workflows, apps & websites that ship.
+                Founder & CEO of Socilet · Websites, apps & AI solutions with zero advance payment.
               </p>
             </div>
           </div>
@@ -109,6 +109,28 @@ function Home() {
         </div>
       </section>
 
+      {/* Socilet zero advance */}
+      <section className="px-4 py-2">
+        <Link
+          to="/socilet"
+          className="surface flex items-center gap-3 p-4 shadow-soft transition hover:shadow-elevated tap-highlight-none"
+        >
+          <div className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-primary/10 text-primary">
+            <ShieldCheck className="h-5 w-5" />
+          </div>
+          <div className="min-w-0 flex-1">
+            <div className="text-[10px] font-semibold uppercase tracking-wider text-primary">
+              Socilet · My agency
+            </div>
+            <div className="mt-0.5 font-semibold leading-snug">₹0 advance — work first, pay later</div>
+            <p className="mt-0.5 text-xs text-muted-foreground">
+              See the finished work, approve it, then pay.
+            </p>
+          </div>
+          <ArrowRight className="h-4 w-4 shrink-0 text-muted-foreground" />
+        </Link>
+      </section>
+
       {/* Daily tip + idea */}
       <Section title="Daily">
         <div className="grid gap-3">
@@ -126,11 +148,6 @@ function Home() {
             <div className="min-w-0">
               <div className="truncate text-sm font-semibold">{current.name}</div>
               <div className="truncate text-xs text-muted-foreground">{current.role}</div>
-            </div>
-            <div className="flex items-center gap-0.5">
-              {Array.from({ length: current.rating }).map((_, i) => (
-                <Star key={i} className="h-3.5 w-3.5 fill-primary text-primary" />
-              ))}
             </div>
           </div>
           <div className="mt-4 flex justify-center gap-1.5">

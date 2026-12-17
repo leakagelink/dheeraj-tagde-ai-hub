@@ -1,13 +1,14 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { RESOURCES } from "@/lib/data";
 import { Section } from "@/components/section";
-import { Download, FileText, ListChecks, Wand2, Wrench } from "lucide-react";
+import { BookOpen, Download, ExternalLink, FileText, ListChecks, Wand2, Wrench } from "lucide-react";
 
 const ICONS = {
   Prompt: Wand2,
   Template: FileText,
   Checklist: ListChecks,
   Tool: Wrench,
+  Guide: BookOpen,
 } as const;
 
 export const Route = createFileRoute("/resources")({
@@ -43,9 +44,21 @@ function Resources() {
                   <div className="mt-0.5 font-semibold leading-snug">{r.title}</div>
                   <p className="mt-1 text-xs text-muted-foreground">{r.description}</p>
                 </div>
-                <button className="shrink-0 grid h-9 w-9 place-items-center rounded-full border bg-card text-muted-foreground transition hover:text-primary">
-                  <Download className="h-4 w-4" />
-                </button>
+                {r.url ? (
+                  <a
+                    href={r.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label={`Read ${r.title}`}
+                    className="shrink-0 grid h-9 w-9 place-items-center rounded-full border bg-card text-muted-foreground transition hover:text-primary"
+                  >
+                    <ExternalLink className="h-4 w-4" />
+                  </a>
+                ) : (
+                  <button className="shrink-0 grid h-9 w-9 place-items-center rounded-full border bg-card text-muted-foreground transition hover:text-primary">
+                    <Download className="h-4 w-4" />
+                  </button>
+                )}
               </div>
             );
           })}
