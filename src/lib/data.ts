@@ -1,9 +1,23 @@
+import carbonvisitIcon from "@/assets/apps/carbonvisit.png.asset.json";
+import helloAishaIcon from "@/assets/apps/hello-aisha.png.asset.json";
+import noirFilesIcon from "@/assets/apps/noir-files.png.asset.json";
+import quickdialIcon from "@/assets/apps/quickdial.png.asset.json";
+import recordedFearIcon from "@/assets/apps/recorded-fear.png.asset.json";
+import sociletAffiliateIcon from "@/assets/apps/socilet-affiliate.png.asset.json";
+import sociletIcon from "@/assets/apps/socilet.jpg.asset.json";
+import stoneLabyrinthIcon from "@/assets/apps/stone-labyrinth.png.asset.json";
+import syncTogetherIcon from "@/assets/apps/synctogether.png.asset.json";
+import talkoraIcon from "@/assets/apps/talkora.png.asset.json";
+import tradevirtIcon from "@/assets/apps/tradevirt.png.asset.json";
+import turfchaloIcon from "@/assets/apps/turfchalo.png.asset.json";
+
 export type Project = {
   id: string;
   title: string;
   category: "Mobile App" | "Software" | "Website" | "AI Project" | "Automation";
   summary: string;
   tech: string[];
+  icon?: string;
   result?: string;
   url?: string;
 };
@@ -84,6 +98,7 @@ export const PROJECTS: Project[] = [
     summary:
       "Practice stock & crypto trading with virtual money. Build portfolios and test strategies without risking a rupee.",
     tech: ["Android", "Finance"],
+    icon: tradevirtIcon.url,
     result: "1K+ downloads on Google Play",
     url: play("online.tradevirt.app"),
   },
@@ -93,6 +108,7 @@ export const PROJECTS: Project[] = [
     category: "Mobile App",
     summary: "Social app to discover people, connect one-on-one and talk over chat, voice and video calls.",
     tech: ["Android", "Social"],
+    icon: talkoraIcon.url,
     result: "1K+ downloads on Google Play",
     url: play("in.talkora.app"),
   },
@@ -102,6 +118,7 @@ export const PROJECTS: Project[] = [
     category: "Mobile App",
     summary: "Crime investigation game where you find clues, interrogate suspects and catch killers.",
     tech: ["Android", "Game"],
+    icon: noirFilesIcon.url,
     result: "100+ downloads on Google Play",
     url: play("com.noir.files.game"),
   },
@@ -111,6 +128,7 @@ export const PROJECTS: Project[] = [
     category: "Mobile App",
     summary: "A real-human chat app — no bots, just genuine one-on-one conversations.",
     tech: ["Android", "Social"],
+    icon: helloAishaIcon.url,
     result: "100+ downloads on Google Play",
     url: play("online.helloaisha.app"),
   },
@@ -120,6 +138,7 @@ export const PROJECTS: Project[] = [
     category: "Mobile App",
     summary: "Private shared rooms to watch YouTube together, share music queues, study with your group and chat in real time.",
     tech: ["Android", "Entertainment"],
+    icon: syncTogetherIcon.url,
     result: "50+ downloads on Google Play",
     url: play("com.synctogether.com"),
   },
@@ -129,6 +148,7 @@ export const PROJECTS: Project[] = [
     category: "Mobile App",
     summary: "Hunt ghosts across 50 spooky levels with night vision, hidden clues and jump scares.",
     tech: ["Android", "Game"],
+    icon: recordedFearIcon.url,
     result: "10+ downloads on Google Play",
     url: play("com.recordedfear.app"),
   },
@@ -138,8 +158,55 @@ export const PROJECTS: Project[] = [
     category: "Mobile App",
     summary: "Local services directory — find electricians, plumbers, AC repair and movers, and contact them by phone or WhatsApp.",
     tech: ["Android", "Business"],
+    icon: quickdialIcon.url,
     result: "10+ downloads on Google Play",
     url: play("com.dialquickahilyanagar.com"),
+  },
+  {
+    id: "turfchalo",
+    title: "TurfChalo: Book Sports Turfs",
+    category: "Mobile App",
+    summary: "Find and book cricket, futsal, badminton and other sports turfs across Madhya Pradesh by date and time.",
+    tech: ["Android", "Sports"],
+    icon: turfchaloIcon.url,
+    result: "10+ downloads on Google Play",
+    url: play("com.turfchalo.app"),
+  },
+  {
+    id: "stone-labyrinth",
+    title: "Stone Labyrinth: Maze Puzzle",
+    category: "Mobile App",
+    summary: "Escape handcrafted 3D stone mazes by finding clues, avoiding fake gates and beating the clock.",
+    tech: ["Android", "Game"],
+    icon: stoneLabyrinthIcon.url,
+    url: play("com.mazeescape.game"),
+  },
+  {
+    id: "socilet-affiliate",
+    title: "Socilet Affiliate & Resell",
+    category: "Mobile App",
+    summary: "Refer or resell Socilet services, share your referral link and track offers, projects and earnings.",
+    tech: ["Android", "Business"],
+    icon: sociletAffiliateIcon.url,
+    url: play("in.socilet.affiliate"),
+  },
+  {
+    id: "socilet-app",
+    title: "Socilet: App & Web Development",
+    category: "Mobile App",
+    summary: "Socilet's own app for zero advance app and website development, project tracking and direct support.",
+    tech: ["Android", "Business"],
+    icon: sociletIcon.url,
+    url: play("com.socilet.app"),
+  },
+  {
+    id: "carbonvisit",
+    title: "Carbon Visit: Home Services",
+    category: "Mobile App",
+    summary: "Book trusted electricians, plumbers, cleaning, car washing and other home services at your doorstep.",
+    tech: ["Android", "Home Services"],
+    icon: carbonvisitIcon.url,
+    url: play("com.carbonvisit.app"),
   },
   {
     id: "school-erp",
