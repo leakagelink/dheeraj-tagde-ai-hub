@@ -327,13 +327,14 @@ export const TESTIMONIALS: Testimonial[] = [
   },
 ];
 
-export type VideoReview = { id: string; title: string };
+// portrait: the video is a tall phone recording (a YouTube Short).
+export type VideoReview = { id: string; title: string; portrait?: boolean };
 
 export const VIDEO_REVIEWS: VideoReview[] = [
-  { id: "g57bSleJEEY", title: "Zero advance website development" },
-  { id: "_8s-7gSdT5E", title: "App development with no upfront cost" },
-  { id: "4oogYX-_a38", title: "Custom website design for a startup" },
-  { id: "Rz6PVUtVYks", title: "Pay after delivery web design" },
+  { id: "g57bSleJEEY", title: "Zero advance website development", portrait: true },
+  { id: "_8s-7gSdT5E", title: "App development with no upfront cost", portrait: true },
+  { id: "4oogYX-_a38", title: "Custom website design for a startup", portrait: true },
+  { id: "Rz6PVUtVYks", title: "Pay after delivery web design", portrait: true },
   { id: "_A-NDWDF9aE", title: "Risk-free website development" },
 ];
 

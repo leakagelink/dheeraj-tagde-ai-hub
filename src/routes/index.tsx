@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState, useEffect } from "react";
 import { Section } from "@/components/section";
+import { VideoReviews } from "@/components/video-reviews";
 import { Button } from "@/components/ui/button";
 import { BRAND } from "@/lib/brand";
 import { PROJECTS, TESTIMONIALS, VIDEO_REVIEWS } from "@/lib/data";
@@ -18,7 +19,6 @@ import {
   MessageSquare,
   Pause,
   Play,
-  PlayCircle,
   Quote,
   Rocket,
   ShieldCheck,
@@ -276,36 +276,7 @@ function Home() {
           </Link>
         }
       >
-        <ul className="-mx-4 flex snap-x scroll-px-4 gap-3 overflow-x-auto px-4 pb-4 pt-1 no-scrollbar sm:-mx-6 sm:scroll-px-6 sm:px-6 lg:mx-0 lg:grid lg:grid-cols-3 lg:overflow-visible lg:px-0 xl:grid-cols-5">
-          {VIDEO_REVIEWS.map((v) => (
-            <li key={v.id} className="w-64 shrink-0 snap-start lg:w-auto">
-              <a
-                href={`https://www.youtube.com/watch?v=${v.id}`}
-                target="_blank"
-                rel="noreferrer"
-                data-testid={`home-video-review-${v.id}`}
-                className="surface lift block h-full overflow-hidden tap-highlight-none"
-              >
-                <div className="relative aspect-video bg-secondary">
-                  <img
-                    src={`https://img.youtube.com/vi/${v.id}/hqdefault.jpg`}
-                    alt={`Client review: ${v.title}`}
-                    loading="lazy"
-                    width={480}
-                    height={360}
-                    className="h-full w-full object-cover"
-                  />
-                  <div className="absolute inset-0 grid place-items-center bg-foreground/25">
-                    <span className="grid h-12 w-12 place-items-center rounded-full bg-brand-gradient text-on-brand shadow-glow">
-                      <PlayCircle className="h-7 w-7" strokeWidth={1.75} />
-                    </span>
-                  </div>
-                </div>
-                <div className="p-3 text-sm font-bold leading-snug">{v.title}</div>
-              </a>
-            </li>
-          ))}
-        </ul>
+        <VideoReviews videos={VIDEO_REVIEWS} />
       </Section>
 
       {/* Testimonials slider */}
