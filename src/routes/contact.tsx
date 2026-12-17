@@ -138,14 +138,14 @@ function ContactRow({
       href={href}
       target="_blank"
       rel="noreferrer"
-      className="surface flex items-center gap-3 p-3.5 transition hover:shadow-elevated tap-highlight-none"
+      className="surface flex min-w-0 items-center gap-3 p-3.5 transition hover:shadow-elevated tap-highlight-none"
     >
       <div className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-primary/10 text-primary">
         <Icon className="h-5 w-5" />
       </div>
       <div className="min-w-0">
         <div className="text-[11px] uppercase tracking-wider text-muted-foreground">{label}</div>
-        <div className="truncate text-sm font-semibold">{value}</div>
+        <div className="text-sm font-semibold break-words">{value}</div>
       </div>
     </a>
   );
