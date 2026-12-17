@@ -140,9 +140,9 @@ export function MobileShell({ children }: { children: ReactNode }) {
         </div>
       </aside>
 
-      <div className="mx-auto flex min-h-screen w-full max-w-3xl flex-col lg:max-w-6xl">
         {/* Phones and tablets: top bar */}
-        <header className="sticky top-0 z-20 grid h-16 grid-cols-[minmax(0,1fr)_auto] items-center gap-3 border-b bg-background/75 px-4 backdrop-blur-xl sm:px-6 lg:hidden">
+        <header className="sticky top-0 z-20 border-b bg-background/75 backdrop-blur-xl lg:hidden">
+        <div className="mx-auto grid h-16 max-w-3xl grid-cols-[minmax(0,1fr)_auto] items-center gap-3 px-4 sm:px-6">
           <Link to="/" className="flex min-w-0 items-center gap-2.5 tap-highlight-none">
             <Logo size={38} />
             <div className="min-w-0">
@@ -155,7 +155,10 @@ export function MobileShell({ children }: { children: ReactNode }) {
             </div>
           </Link>
           <ThemeToggle />
+        </div>
         </header>
+
+      <div className="mx-auto flex min-h-[calc(100dvh-4rem)] w-full max-w-3xl flex-col lg:min-h-screen lg:max-w-6xl">
 
         <main className={cn("flex-1", isChatThread ? "" : "pb-28 lg:pb-12 lg:pt-2")}>
           {children}

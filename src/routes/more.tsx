@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Section } from "@/components/section";
-import { Briefcase, Building2, FileText, Folder, MessageCircle, Sparkles, Star, Wrench } from "lucide-react";
+import { tile } from "@/lib/tints";
+import { Briefcase, Building2, FileText, Folder, MessageCircle, Sparkles, Star, Mail } from "lucide-react";
 
 const ITEMS = [
   { to: "/socilet", label: "About Socilet", desc: "My agency · ₹0 advance", icon: Building2 },
@@ -10,7 +11,7 @@ const ITEMS = [
   { to: "/resources", label: "Resources", desc: "Free downloads", icon: FileText },
   { to: "/tools", label: "AI Tools Hub", desc: "8 generators", icon: Sparkles },
   { to: "/chat", label: "AI Consultant", desc: "Ask me anything", icon: MessageCircle },
-  { to: "/contact", label: "Contact", desc: "WhatsApp · Email", icon: Wrench },
+  { to: "/contact", label: "Contact", desc: "WhatsApp · Email", icon: Mail },
 ] as const;
 
 export const Route = createFileRoute("/more")({
@@ -20,6 +21,8 @@ export const Route = createFileRoute("/more")({
       { name: "description", content: "All sections of the Dheeraj Tagde app." },
       { property: "og:title", content: "More" },
       { property: "og:description", content: "Browse every section." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: More,
@@ -29,20 +32,20 @@ function More() {
   return (
     <div>
       <Section eyebrow="Browse" title="Everything in one place">
-        <div className="grid grid-cols-2 gap-3">
-          {ITEMS.map((it) => {
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
+          {ITEMS.map((it, i) => {
             const Icon = it.icon;
             return (
               <Link
                 key={it.to}
                 to={it.to}
-                className="surface flex flex-col gap-2 p-4 transition hover:shadow-elevated tap-highlight-none"
+                className="surface lift flex h-full flex-col gap-3 p-4 tap-highlight-none"
               >
-                <div className="grid h-10 w-10 place-items-center rounded-xl bg-primary/10 text-primary">
+                <div className={`grid h-12 w-12 place-items-center rounded-2xl ${tile(i)}`}>
                   <Icon className="h-5 w-5" />
                 </div>
                 <div>
-                  <div className="font-semibold leading-tight">{it.label}</div>
+                  <div className="font-bold leading-tight">{it.label}</div>
                   <div className="mt-0.5 text-xs text-muted-foreground">{it.desc}</div>
                 </div>
               </Link>

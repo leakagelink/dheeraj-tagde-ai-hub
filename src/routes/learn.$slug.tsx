@@ -48,7 +48,7 @@ function ArticlePage() {
 
   return (
     <div>
-      <Section>
+      <Section className="mx-auto w-full max-w-3xl">
         <Link
           to="/learn"
           className="mb-4 inline-flex items-center gap-1 text-xs font-medium text-muted-foreground hover:text-foreground"
@@ -58,7 +58,7 @@ function ArticlePage() {
         <div className="text-[11px] font-semibold uppercase tracking-wider text-primary">
           {article.category}
         </div>
-        <h1 className="mt-1.5 text-2xl font-bold leading-tight tracking-tight">{article.title}</h1>
+        <h1 className="mt-1.5 text-2xl font-bold leading-tight tracking-tight sm:text-4xl">{article.title}</h1>
         <div className="mt-2 flex items-center justify-between">
           <div className="flex items-center gap-1 text-xs text-muted-foreground">
             <Clock className="h-3 w-3" /> {article.readTime}

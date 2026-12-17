@@ -22,6 +22,8 @@ export const Route = createFileRoute("/contact")({
       { name: "description", content: "Reach Dheeraj Tagde and Socilet on WhatsApp, phone or email. Office in Bhopal, India." },
       { property: "og:title", content: "Contact" },
       { property: "og:description", content: "Get in touch with Dheeraj Tagde." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: Contact,
@@ -48,7 +50,7 @@ function Contact() {
   return (
     <div>
       <Section eyebrow="Contact" title="Let's talk">
-        <div className="grid gap-2.5">
+        <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
           <ContactRow
             icon={MessageCircle}
             label="WhatsApp"
@@ -78,14 +80,14 @@ function Contact() {
           />
         </div>
 
-        {BRAND.socials.length > 0 && <div className="mt-5 grid grid-cols-2 gap-2">
+        {BRAND.socials.length > 0 && <div className="mt-5 grid grid-cols-2 gap-2.5 sm:max-w-md">
           {BRAND.socials.map((s) => (
             <a
               key={s.name}
               href={s.url}
               target="_blank"
               rel="noreferrer"
-              className="surface grid place-items-center px-2 py-3 text-[11px] font-medium transition hover:shadow-elevated tap-highlight-none"
+              className="surface lift grid place-items-center px-2 py-3.5 text-sm font-bold tap-highlight-none"
             >
               {s.name}
             </a>
@@ -94,7 +96,7 @@ function Contact() {
       </Section>
 
       <Section title="Direct inquiry">
-        <form onSubmit={submit} className="surface space-y-3 p-4">
+        <form onSubmit={submit} className="surface max-w-xl space-y-3 p-4 sm:p-6">
           <Input
             value={form.name}
             onChange={(e) => setForm({ ...form, name: e.target.value })}
@@ -113,7 +115,7 @@ function Contact() {
             rows={4}
             className="resize-none"
           />
-          <Button type="submit" className="h-11 w-full rounded-xl">
+          <Button type="submit" className="h-12 w-full rounded-2xl font-bold">
             Send
           </Button>
         </form>
@@ -138,9 +140,9 @@ function ContactRow({
       href={href}
       target="_blank"
       rel="noreferrer"
-      className="surface flex min-w-0 items-center gap-3 p-3.5 transition hover:shadow-elevated tap-highlight-none"
+      className="surface lift flex min-w-0 items-center gap-3 p-4 tap-highlight-none"
     >
-      <div className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-primary/10 text-primary">
+      <div className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-brand-gradient text-on-brand shadow-glow">
         <Icon className="h-5 w-5" />
       </div>
       <div className="min-w-0">

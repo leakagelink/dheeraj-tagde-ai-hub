@@ -74,7 +74,7 @@ function ToolPage() {
 
   return (
     <div>
-      <Section>
+      <Section className="mx-auto w-full max-w-3xl">
         <Link
           to="/tools"
           className="mb-3 inline-flex items-center gap-1 text-xs font-medium text-muted-foreground hover:text-foreground"
@@ -82,11 +82,11 @@ function ToolPage() {
           <ArrowLeft className="h-3.5 w-3.5" /> All tools
         </Link>
         <div className="flex items-start gap-3">
-          <div className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-primary/10 text-primary">
+          <div className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-brand-gradient text-on-brand shadow-glow">
             <Sparkles className="h-5 w-5" />
           </div>
           <div className="min-w-0">
-            <h1 className="text-lg font-bold leading-tight">{tool.name}</h1>
+            <h1 className="text-xl font-bold leading-tight sm:text-2xl">{tool.name}</h1>
             <p className="mt-0.5 text-xs text-muted-foreground">{tool.description}</p>
           </div>
         </div>
@@ -100,7 +100,7 @@ function ToolPage() {
             rows={4}
             className="mt-1.5 resize-none"
           />
-          <Button onClick={onGenerate} disabled={loading || !prompt.trim()} className="mt-3 h-11 w-full rounded-xl">
+          <Button onClick={onGenerate} disabled={loading || !prompt.trim()} className="mt-3 h-12 w-full rounded-2xl font-bold">
             {loading ? (
               <>
                 <Loader2 className="mr-2 h-4 w-4 animate-spin" /> Generating…

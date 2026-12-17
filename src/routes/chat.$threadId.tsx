@@ -80,7 +80,7 @@ function ChatThreadPage() {
   }
 
   return (
-    <div className="flex h-[calc(100dvh-64px)] flex-col">
+    <div className="mx-auto flex h-[calc(100dvh-4rem)] w-full max-w-3xl flex-col lg:h-dvh">
       <div className="flex items-center gap-3 border-b px-4 py-2.5">
         <Link
           to="/chat"

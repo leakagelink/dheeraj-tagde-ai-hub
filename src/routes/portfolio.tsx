@@ -45,7 +45,7 @@ function Portfolio() {
         <p className="mb-4 text-sm leading-relaxed text-muted-foreground">
           Explore four app walkthroughs. Tap play to watch a demo right here.
         </p>
-        <div className="grid gap-4 sm:grid-cols-2">
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {DEMOS.map((demo) => (
             <article key={demo.id} className="surface min-w-0 overflow-hidden shadow-soft">
               <video
@@ -74,15 +74,15 @@ function Portfolio() {
         </div>
       </Section>
       <Section eyebrow="Portfolio" title="Selected work">
-        <div className="-mx-4 mb-4 overflow-x-auto px-4">
-          <div className="flex gap-2">
+        <div className="-mx-4 mb-4 overflow-x-auto px-4 no-scrollbar sm:mx-0 sm:px-0">
+          <div className="flex gap-2 sm:flex-wrap">
             {FILTERS.map((c) => (
               <button
                 key={c}
                 onClick={() => setF(c)}
-                className={`shrink-0 rounded-full border px-3.5 py-1.5 text-xs font-medium transition tap-highlight-none ${
+                className={`shrink-0 rounded-full border px-4 py-2 text-xs font-bold transition tap-highlight-none ${
                   f === c
-                    ? "border-primary bg-primary text-primary-foreground"
+                    ? "border-transparent bg-brand-gradient text-on-brand shadow-glow"
                     : "bg-card text-muted-foreground hover:text-foreground"
                 }`}
               >
@@ -92,9 +92,9 @@ function Portfolio() {
           </div>
         </div>
 
-        <div className="grid items-stretch gap-3 sm:grid-cols-2">
+        <div className="grid items-stretch gap-3 sm:grid-cols-2 xl:grid-cols-3">
           {items.map((p) => (
-            <article key={p.id} className="surface flex min-w-0 flex-col p-4 shadow-soft">
+            <article key={p.id} className="surface lift flex min-w-0 flex-col p-4 sm:p-5">
               <div className="grid grid-cols-[auto_minmax(0,1fr)] items-start gap-3">
                 {p.icon ? (
                   <img
@@ -139,7 +139,7 @@ function Portfolio() {
                     href={p.url}
                     target="_blank"
                     rel="noreferrer"
-                    className="inline-flex w-fit items-center gap-1.5 rounded-xl bg-primary px-3.5 py-2 text-xs font-semibold text-primary-foreground transition hover:opacity-90 tap-highlight-none"
+                    className="inline-flex w-fit items-center gap-1.5 rounded-xl bg-brand-gradient px-3.5 py-2 text-xs font-bold text-on-brand shadow-glow transition hover:brightness-110 tap-highlight-none"
                   >
                     {p.url.includes("play.google.com") ? "Get it on Google Play" : p.url.includes("socilet.in") ? "Read case study" : "Visit website"}
                     <ExternalLink className="h-3.5 w-3.5 shrink-0" />

@@ -23,6 +23,8 @@ export const Route = createFileRoute("/learn")({
       { name: "description", content: "Tutorials and guides on AI, automation and app development." },
       { property: "og:title", content: "Learning Center" },
       { property: "og:description", content: "Tutorials on AI, automation and app dev." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: Learn,
@@ -38,15 +40,15 @@ function Learn() {
   return (
     <div>
       <Section eyebrow="Learning Center" title="Sharpen your AI craft">
-        <div className="-mx-4 mb-4 overflow-x-auto px-4">
-          <div className="flex gap-2">
+        <div className="-mx-4 mb-4 overflow-x-auto px-4 no-scrollbar sm:mx-0 sm:px-0">
+          <div className="flex gap-2 sm:flex-wrap">
             {CATEGORIES.map((c) => (
               <button
                 key={c}
                 onClick={() => setCat(c)}
-                className={`shrink-0 rounded-full border px-3.5 py-1.5 text-xs font-medium transition tap-highlight-none ${
+                className={`shrink-0 rounded-full border px-4 py-2 text-xs font-bold transition tap-highlight-none ${
                   cat === c
-                    ? "border-primary bg-primary text-primary-foreground"
+                    ? "border-transparent bg-brand-gradient text-on-brand shadow-glow"
                     : "bg-card text-muted-foreground hover:text-foreground"
                 }`}
               >
@@ -56,13 +58,13 @@ function Learn() {
           </div>
         </div>
 
-        <div className="grid gap-3">
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {items.map((a) => (
             <Link
               key={a.slug}
               to="/learn/$slug"
               params={{ slug: a.slug }}
-              className="surface block p-4 transition hover:shadow-elevated tap-highlight-none"
+              className="surface lift block h-full p-4 sm:p-5 tap-highlight-none"
             >
               <div className="flex items-center justify-between text-[10px] font-semibold uppercase tracking-wider">
                 <span className="text-primary">{a.category}</span>
@@ -78,7 +80,7 @@ function Learn() {
             </Link>
           ))}
           {items.length === 0 && (
-            <div className="rounded-xl border border-dashed p-8 text-center text-sm text-muted-foreground">
+            <div className="rounded-2xl border border-dashed p-8 text-center text-sm text-muted-foreground sm:col-span-2 lg:col-span-3">
               No articles in this category yet.
             </div>
           )}

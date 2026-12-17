@@ -20,6 +20,8 @@ export const Route = createFileRoute("/chat")({
       { name: "description", content: "Chat with Dheeraj's AI consultant about apps, AI, startups and growth." },
       { property: "og:title", content: "AI Consultant Chat" },
       { property: "og:description", content: "Ask about apps, AI, startups and growth." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: ChatIndex,
@@ -54,16 +56,16 @@ function ChatIndex() {
 
   return (
     <div>
-      <Section eyebrow="AI Consultant" title="Your conversations">
+      <Section eyebrow="AI Consultant" title="Your conversations" className="mx-auto w-full max-w-3xl">
         <p className="-mt-2 mb-4 text-sm text-muted-foreground">
           A focused AI trained on Dheeraj's areas: apps, AI automation, startups, websites, growth.
         </p>
-        <Button onClick={newThread} className="mb-5 h-11 w-full rounded-xl">
+        <Button onClick={newThread} className="mb-5 h-12 w-full rounded-2xl font-bold">
           <MessageSquarePlus className="mr-1.5 h-4 w-4" /> Start new chat
         </Button>
 
         {threads === null ? null : threads.length === 0 ? (
-          <div className="rounded-xl border border-dashed p-8 text-center">
+          <div className="rounded-2xl border border-dashed bg-card/60 p-8 text-center">
             <MessageCircle className="mx-auto h-8 w-8 text-muted-foreground/60" />
             <div className="mt-2 text-sm font-medium">No conversations yet</div>
             <p className="mt-1 text-xs text-muted-foreground">

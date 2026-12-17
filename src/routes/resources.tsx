@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { RESOURCES } from "@/lib/data";
 import { Section } from "@/components/section";
+import { tile } from "@/lib/tints";
 import { BookOpen, Download, ExternalLink, FileText, ListChecks, Wand2, Wrench } from "lucide-react";
 
 const ICONS = {
@@ -18,6 +19,8 @@ export const Route = createFileRoute("/resources")({
       { name: "description", content: "Prompts, templates, checklists and tool recommendations." },
       { property: "og:title", content: "Resources" },
       { property: "og:description", content: "Free downloads for builders." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: Resources,
@@ -27,12 +30,12 @@ function Resources() {
   return (
     <div>
       <Section eyebrow="Resources" title="Free for builders">
-        <div className="grid gap-3">
-          {RESOURCES.map((r) => {
+        <div className="grid gap-3 sm:grid-cols-2">
+          {RESOURCES.map((r, i) => {
             const Icon = ICONS[r.type];
             return (
               <div key={r.id} className="surface flex items-start gap-3 p-4">
-                <div className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-primary/10 text-primary">
+                <div className={`grid h-11 w-11 shrink-0 place-items-center rounded-2xl ${tile(i)}`}>
                   <Icon className="h-5 w-5" />
                 </div>
                 <div className="min-w-0 flex-1">

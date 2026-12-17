@@ -24,6 +24,8 @@ export const Route = createFileRoute("/services")({
       { name: "description", content: "Websites, mobile apps, AI solutions, Laravel & PHP, SEO and digital marketing — all with zero advance payment." },
       { property: "og:title", content: "Services" },
       { property: "og:description", content: "What I build for clients." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: Services,
@@ -50,19 +52,19 @@ function Services() {
   return (
     <div>
       <Section eyebrow="Services" title="Pick what you need">
-        <div className="mb-4 rounded-2xl bg-primary/10 p-4 text-sm">
-          <div className="font-semibold text-primary">₹0 advance on every project</div>
-          <p className="mt-1 text-xs text-foreground/80">
+        <div className="mb-4 rounded-[1.25rem] bg-brand-gradient p-4 text-sm text-on-brand shadow-glow sm:p-5">
+          <div className="font-display text-base font-bold">₹0 advance on every project</div>
+          <p className="mt-1 text-xs text-on-brand/85 sm:text-sm">
             Socilet builds first. You review the finished work and pay only after you approve it.
           </p>
         </div>
-        <div className="grid gap-3">
+        <div className="grid items-stretch gap-3 sm:grid-cols-2">
           {SERVICES.map((s) => (
             <button
               key={s.id}
               onClick={() => setServiceId(s.id)}
-              className={`surface w-full p-4 text-left transition tap-highlight-none ${
-                serviceId === s.id ? "ring-2 ring-primary" : "hover:shadow-elevated"
+              className={`surface flex h-full w-full flex-col p-4 text-left transition sm:p-5 tap-highlight-none ${
+                serviceId === s.id ? "ring-2 ring-primary shadow-elevated" : "lift"
               }`}
             >
               <div className="flex items-start justify-between gap-3">
@@ -90,7 +92,7 @@ function Services() {
       </Section>
 
       <Section title="SEO backlink packages">
-        <div className="grid gap-3">
+        <div className="grid items-stretch gap-3 md:grid-cols-3">
           {SEO_PACKAGES.map((p) => (
             <div key={p.id} className={`surface p-4 ${p.popular ? "ring-2 ring-primary" : ""}`}>
               <div className="flex items-start justify-between gap-3">
@@ -122,7 +124,7 @@ function Services() {
       </Section>
 
       <Section title="Send an inquiry">
-        <form onSubmit={submit} className="surface space-y-3 p-4">
+        <form onSubmit={submit} className="surface max-w-xl space-y-3 p-4 sm:p-6">
           <div>
             <label className="text-xs font-medium text-muted-foreground">Name</label>
             <Input
@@ -152,7 +154,7 @@ function Services() {
               className="mt-1 resize-none"
             />
           </div>
-          <Button type="submit" className="h-11 w-full rounded-xl">
+          <Button type="submit" className="h-12 w-full rounded-2xl font-bold">
             Send via WhatsApp
           </Button>
         </form>

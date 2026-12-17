@@ -28,14 +28,14 @@ function Reviews() {
           <h3 className="mb-2.5 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
             Video testimonials
           </h3>
-          <div className="grid gap-3">
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {VIDEO_REVIEWS.map((v) => (
               <a
                 key={v.id}
                 href={`https://www.youtube.com/watch?v=${v.id}`}
                 target="_blank"
                 rel="noreferrer"
-                className="surface block overflow-hidden transition hover:shadow-elevated tap-highlight-none"
+                className="surface lift block overflow-hidden tap-highlight-none"
               >
                 <div className="relative aspect-video bg-secondary">
                   <img
@@ -59,9 +59,9 @@ function Reviews() {
         <h3 className="mb-2.5 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
           Written reviews
         </h3>
-        <div className="grid gap-3">
+        <div className="grid gap-3 sm:grid-cols-2">
           {TESTIMONIALS.map((t) => (
-            <div key={t.id} className="surface p-4">
+            <div key={t.id} className="surface p-4 sm:p-5">
               <Quote className="h-5 w-5 text-primary/40" />
               <p className="mt-2 text-sm leading-relaxed">"{t.quote}"</p>
               <div className="mt-3 min-w-0">
