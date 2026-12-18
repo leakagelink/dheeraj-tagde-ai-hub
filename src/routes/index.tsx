@@ -5,7 +5,7 @@ import { VideoReviews } from "@/components/video-reviews";
 import { Button } from "@/components/ui/button";
 import { BRAND } from "@/lib/brand";
 import { PROJECTS, TESTIMONIALS, VIDEO_REVIEWS } from "@/lib/data";
-import portrait from "@/assets/dheeraj-portrait.jpg";
+import portrait from "@/assets/founder-dheeraj.jpg.asset.json";
 import { tile } from "@/lib/tints";
 import {
   ArrowRight,
@@ -107,7 +107,7 @@ function Home() {
             <div className="min-w-0">
               <div className="grid grid-cols-[auto_minmax(0,1fr)] items-center gap-4 lg:block">
                 <img
-                  src={portrait}
+                  src={portrait.url}
                   alt="Dheeraj Tagde portrait"
                   width={96}
                   height={96}
@@ -157,7 +157,7 @@ function Home() {
             </div>
 
             <img
-              src={portrait}
+              src={portrait.url}
               alt=""
               width={288}
               height={288}
