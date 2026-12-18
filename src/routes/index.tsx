@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState, useEffect } from "react";
 import { Section } from "@/components/section";
 import { VideoReviews } from "@/components/video-reviews";
+import { WorkVideos } from "@/components/work-videos";
 import { Button } from "@/components/ui/button";
 import { BRAND } from "@/lib/brand";
 import { PROJECTS, TESTIMONIALS, VIDEO_REVIEWS } from "@/lib/data";
@@ -340,39 +341,7 @@ function Home() {
           </Link>
         }
       >
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {PROJECTS.slice(0, 3).map((p, i) => (
-            <Link
-              key={p.id}
-              to="/portfolio"
-              className="surface lift grid grid-cols-[auto_minmax(0,1fr)] items-start gap-3 p-4 tap-highlight-none"
-            >
-              {p.icon ? (
-                <img
-                  src={p.icon}
-                  alt=""
-                  width={48}
-                  height={48}
-                  loading="lazy"
-                  className="h-12 w-12 rounded-2xl bg-secondary object-cover ring-1 ring-border"
-                />
-              ) : (
-                <span className={`grid h-12 w-12 place-items-center rounded-2xl ${tile(i)}`}>
-                  <Smartphone className="h-5 w-5" />
-                </span>
-              )}
-              <div className="min-w-0">
-                <div className="text-[10px] font-bold uppercase tracking-wider text-primary">
-                  {p.category}
-                </div>
-                <div className="mt-0.5 font-bold leading-snug">{p.title}</div>
-                <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-muted-foreground">
-                  {p.summary}
-                </p>
-              </div>
-            </Link>
-          ))}
-        </div>
+        <WorkVideos />
       </Section>
 
       {/* Closing call to action */}
