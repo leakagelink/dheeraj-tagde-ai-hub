@@ -2,17 +2,19 @@ import { useState } from "react";
 import { Play } from "lucide-react";
 import type { VideoReview } from "@/lib/data";
 
-// Client video reviews, stacked on phones. A review plays inside the app:
+// Home uses swipeable cards; the full reviews page uses a grid. A review plays inside the app:
 // tapping a card swaps its thumbnail for the player, one video at a time.
-export function VideoReviews({ videos }: { videos: VideoReview[] }) {
+export function VideoReviews({ videos, carousel = false }: { videos: VideoReview[]; carousel?: boolean }) {
   const [activeId, setActiveId] = useState<string | null>(null);
 
   return (
-    <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    <ul className={carousel
+      ? "-mx-4 flex snap-x scroll-px-4 items-start gap-3 overflow-x-auto px-4 pb-4 pt-1 no-scrollbar sm:-mx-6 sm:scroll-px-6 sm:px-6 lg:mx-0 lg:grid lg:grid-cols-3 lg:overflow-visible lg:px-0 xl:grid-cols-5"
+      : "grid gap-4 sm:grid-cols-2 lg:grid-cols-3"}>
       {videos.map((v) => {
         const active = activeId === v.id;
         return (
-          <li key={v.id} data-testid={`video-review-${v.id}`} className="surface overflow-hidden">
+          <li key={v.id} data-testid={`video-review-${v.id}`} className={carousel ? "surface w-64 shrink-0 snap-start overflow-hidden lg:w-auto" : "surface overflow-hidden"}>
             {active ? (
               <div className="bg-foreground">
                 <iframe

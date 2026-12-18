@@ -276,7 +276,7 @@ function Home() {
           </Link>
         }
       >
-        <VideoReviews videos={VIDEO_REVIEWS} />
+        <VideoReviews videos={VIDEO_REVIEWS} carousel />
       </Section>
 
       {/* Testimonials slider */}
