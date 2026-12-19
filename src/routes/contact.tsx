@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { Section } from "@/components/section";
 import { BRAND } from "@/lib/brand";
 import { Button } from "@/components/ui/button";
@@ -116,8 +116,15 @@ function Contact() {
             className="resize-none"
           />
           <Button type="submit" className="h-12 w-full rounded-2xl font-bold">
-            Send
+            Send via WhatsApp
           </Button>
+          <p className="text-[11px] leading-relaxed text-muted-foreground">
+            Sending opens WhatsApp with your message. Nothing is stored in this app. See the{" "}
+            <Link to="/privacy" className="font-semibold text-primary underline-offset-2 hover:underline">
+              Privacy Policy
+            </Link>
+            .
+          </p>
         </form>
       </Section>
     </div>

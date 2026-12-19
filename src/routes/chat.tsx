@@ -58,7 +58,7 @@ function ChatIndex() {
     <div>
       <Section eyebrow="AI Consultant" title="Your conversations" className="mx-auto w-full max-w-3xl">
         <p className="-mt-2 mb-4 text-sm text-muted-foreground">
-          A focused AI trained on Dheeraj's areas: apps, AI automation, startups, websites, growth.
+          An AI assistant for questions on apps, AI automation, startups, websites and growth. Answers are AI-generated and can be wrong.
         </p>
         <Button onClick={newThread} className="mb-5 h-12 w-full rounded-2xl font-bold">
           <MessageSquarePlus className="mr-1.5 h-4 w-4" /> Start new chat

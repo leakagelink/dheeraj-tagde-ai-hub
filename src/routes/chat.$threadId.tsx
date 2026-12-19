@@ -18,6 +18,7 @@ import {
 } from "@/components/ai-elements/prompt-input";
 import { Shimmer } from "@/components/ai-elements/shimmer";
 import { Logo } from "@/components/logo";
+import { AiNotice, ReportAiAnswer } from "@/components/ai-notice";
 import { ArrowLeft, MessageSquare } from "lucide-react";
 import { readLocal, writeLocal } from "@/lib/storage";
 import type { ChatThread } from "./chat";
@@ -94,7 +95,7 @@ function ChatThreadPage() {
           <div className="min-w-0">
             <div className="truncate text-sm font-semibold leading-tight">AI Consultant</div>
             <div className="text-[11px] text-muted-foreground leading-tight">
-              Trained on Dheeraj's expertise
+              AI-generated answers · can be wrong
             </div>
           </div>
         </div>
@@ -118,9 +119,16 @@ function ChatThreadPage() {
             return (
               <Message key={m.id} from={m.role === "user" ? "user" : "assistant"}>
                 {m.role === "assistant" ? (
-                  <MessageContent>
-                    <MessageResponse>{text}</MessageResponse>
-                  </MessageContent>
+                  <>
+                    <MessageContent>
+                      <MessageResponse>{text}</MessageResponse>
+                    </MessageContent>
+                    {!(isLoading && m.id === messages[messages.length - 1]?.id) && (
+                      <div>
+                        <ReportAiAnswer source="AI Consultant" answer={text} />
+                      </div>
+                    )}
+                  </>
                 ) : (
                   <MessageContent>{text}</MessageContent>
                 )}
@@ -153,6 +161,7 @@ function ChatThreadPage() {
             <PromptInputSubmit status={status} disabled={isLoading} size="icon-sm" />
           </PromptInputFooter>
         </PromptInput>
+        <AiNotice className="mt-2 px-1" />
       </div>
     </div>
   );

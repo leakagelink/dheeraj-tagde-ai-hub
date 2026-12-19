@@ -502,9 +502,9 @@ export const SERVICES: Service[] = [
 export type Resource = {
   id: string;
   title: string;
-  type: "Prompt" | "Template" | "Checklist" | "Tool" | "Guide";
+  type: "Guide";
   description: string;
-  url?: string;
+  url: string;
 };
 
 const guide = (slug: string) => `https://socilet.com/guides/${slug}`;
@@ -519,12 +519,6 @@ export const RESOURCES: Resource[] = [
   { id: "g7", title: "Website maintenance cost", type: "Guide", description: "What hosting, updates, security and backups cost per month.", url: guide("website-maintenance-cost") },
   { id: "g8", title: "Small business marketing budget", type: "Guide", description: "How to split spend across SEO, ads and content, and what to cut first.", url: guide("small-business-digital-marketing-budget") },
   { id: "g9", title: "Web developer hourly rates", type: "Guide", description: "Rates by experience and region, and when fixed price beats hourly.", url: guide("how-much-do-web-developers-charge-per-hour") },
-  { id: "r1", title: "Founder cold-email starter pack", type: "Prompt", description: "12 prompts I use to write outbound that actually replies." },
-  { id: "r2", title: "AI workflow audit checklist", type: "Checklist", description: "37 questions before you automate anything in your business." },
-  { id: "r3", title: "Landing page brief template", type: "Template", description: "The exact doc I send clients before a design kickoff." },
-  { id: "r4", title: "Cursor AI prompt library", type: "Prompt", description: "Ready-to-paste prompts for refactoring, tests, and reviews." },
-  { id: "r5", title: "App Store submission checklist", type: "Checklist", description: "Everything Apple will ask you for. Save yourself a rejection." },
-  { id: "r6", title: "Recommended toolstack 2026", type: "Tool", description: "What I actually use — and what I quietly dropped this year." },
 ];
 
 export type AiTool = {

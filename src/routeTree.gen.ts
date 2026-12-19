@@ -15,11 +15,13 @@ import { Route as ContactRouteImport } from './routes/contact'
 import { Route as LearnRouteImport } from './routes/learn'
 import { Route as MoreRouteImport } from './routes/more'
 import { Route as PortfolioRouteImport } from './routes/portfolio'
+import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as ResourcesRouteImport } from './routes/resources'
 import { Route as ReviewsRouteImport } from './routes/reviews'
 import { Route as ServicesRouteImport } from './routes/services'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as SociletRouteImport } from './routes/socilet'
+import { Route as TermsRouteImport } from './routes/terms'
 import { Route as ToolsRouteImport } from './routes/tools'
 import { Route as ApiChatRouteImport } from './routes/api/chat'
 import { Route as ChatThreadIdRouteImport } from './routes/chat.$threadId'
@@ -56,6 +58,11 @@ const PortfolioRoute = PortfolioRouteImport.update({
   path: '/portfolio',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ResourcesRoute = ResourcesRouteImport.update({
   id: '/resources',
   path: '/resources',
@@ -79,6 +86,11 @@ const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
 const SociletRoute = SociletRouteImport.update({
   id: '/socilet',
   path: '/socilet',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TermsRoute = TermsRouteImport.update({
+  id: '/terms',
+  path: '/terms',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ToolsRoute = ToolsRouteImport.update({
@@ -114,11 +126,13 @@ export interface FileRoutesByFullPath {
   '/learn': typeof LearnRouteWithChildren
   '/more': typeof MoreRoute
   '/portfolio': typeof PortfolioRoute
+  '/privacy': typeof PrivacyRoute
   '/resources': typeof ResourcesRoute
   '/reviews': typeof ReviewsRoute
   '/services': typeof ServicesRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/socilet': typeof SociletRoute
+  '/terms': typeof TermsRoute
   '/tools': typeof ToolsRouteWithChildren
   '/api/chat': typeof ApiChatRoute
   '/chat/$threadId': typeof ChatThreadIdRoute
@@ -132,11 +146,13 @@ export interface FileRoutesByTo {
   '/learn': typeof LearnRouteWithChildren
   '/more': typeof MoreRoute
   '/portfolio': typeof PortfolioRoute
+  '/privacy': typeof PrivacyRoute
   '/resources': typeof ResourcesRoute
   '/reviews': typeof ReviewsRoute
   '/services': typeof ServicesRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/socilet': typeof SociletRoute
+  '/terms': typeof TermsRoute
   '/tools': typeof ToolsRouteWithChildren
   '/api/chat': typeof ApiChatRoute
   '/chat/$threadId': typeof ChatThreadIdRoute
@@ -151,11 +167,13 @@ export interface FileRoutesById {
   '/learn': typeof LearnRouteWithChildren
   '/more': typeof MoreRoute
   '/portfolio': typeof PortfolioRoute
+  '/privacy': typeof PrivacyRoute
   '/resources': typeof ResourcesRoute
   '/reviews': typeof ReviewsRoute
   '/services': typeof ServicesRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/socilet': typeof SociletRoute
+  '/terms': typeof TermsRoute
   '/tools': typeof ToolsRouteWithChildren
   '/api/chat': typeof ApiChatRoute
   '/chat/$threadId': typeof ChatThreadIdRoute
@@ -171,11 +189,13 @@ export interface FileRouteTypes {
     | '/learn'
     | '/more'
     | '/portfolio'
+    | '/privacy'
     | '/resources'
     | '/reviews'
     | '/services'
     | '/sitemap.xml'
     | '/socilet'
+    | '/terms'
     | '/tools'
     | '/api/chat'
     | '/chat/$threadId'
@@ -189,11 +209,13 @@ export interface FileRouteTypes {
     | '/learn'
     | '/more'
     | '/portfolio'
+    | '/privacy'
     | '/resources'
     | '/reviews'
     | '/services'
     | '/sitemap.xml'
     | '/socilet'
+    | '/terms'
     | '/tools'
     | '/api/chat'
     | '/chat/$threadId'
@@ -207,11 +229,13 @@ export interface FileRouteTypes {
     | '/learn'
     | '/more'
     | '/portfolio'
+    | '/privacy'
     | '/resources'
     | '/reviews'
     | '/services'
     | '/sitemap.xml'
     | '/socilet'
+    | '/terms'
     | '/tools'
     | '/api/chat'
     | '/chat/$threadId'
@@ -226,11 +250,13 @@ export interface RootRouteChildren {
   LearnRoute: typeof LearnRouteWithChildren
   MoreRoute: typeof MoreRoute
   PortfolioRoute: typeof PortfolioRoute
+  PrivacyRoute: typeof PrivacyRoute
   ResourcesRoute: typeof ResourcesRoute
   ReviewsRoute: typeof ReviewsRoute
   ServicesRoute: typeof ServicesRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   SociletRoute: typeof SociletRoute
+  TermsRoute: typeof TermsRoute
   ToolsRoute: typeof ToolsRouteWithChildren
   ApiChatRoute: typeof ApiChatRoute
 }
@@ -279,6 +305,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PortfolioRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/privacy': {
+      id: '/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof PrivacyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/resources': {
       id: '/resources'
       path: '/resources'
@@ -312,6 +345,13 @@ declare module '@tanstack/react-router' {
       path: '/socilet'
       fullPath: '/socilet'
       preLoaderRoute: typeof SociletRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/terms': {
+      id: '/terms'
+      path: '/terms'
+      fullPath: '/terms'
+      preLoaderRoute: typeof TermsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/tools': {
@@ -389,11 +429,13 @@ const rootRouteChildren: RootRouteChildren = {
   LearnRoute: LearnRouteWithChildren,
   MoreRoute: MoreRoute,
   PortfolioRoute: PortfolioRoute,
+  PrivacyRoute: PrivacyRoute,
   ResourcesRoute: ResourcesRoute,
   ReviewsRoute: ReviewsRoute,
   ServicesRoute: ServicesRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   SociletRoute: SociletRoute,
+  TermsRoute: TermsRoute,
   ToolsRoute: ToolsRouteWithChildren,
   ApiChatRoute: ApiChatRoute,
 }

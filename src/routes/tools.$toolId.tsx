@@ -9,6 +9,7 @@ import { Section } from "@/components/section";
 import { readLocal, writeLocal } from "@/lib/storage";
 import { ArrowLeft, Bookmark, Copy, Loader2, Sparkles } from "lucide-react";
 import { toast } from "sonner";
+import { AiNotice, ReportAiAnswer } from "@/components/ai-notice";
 
 export const Route = createFileRoute("/tools/$toolId")({
   loader: ({ params }) => {
@@ -109,6 +110,7 @@ function ToolPage() {
               <>Generate</>
             )}
           </Button>
+          <AiNotice className="mt-3" />
         </div>
 
         {result && (
@@ -129,6 +131,9 @@ function ToolPage() {
             <pre className="mt-3 whitespace-pre-wrap text-sm leading-relaxed text-foreground">
               {result}
             </pre>
+            <div className="mt-3 border-t pt-2">
+              <ReportAiAnswer source={tool.name} answer={result} />
+            </div>
           </div>
         )}
       </Section>

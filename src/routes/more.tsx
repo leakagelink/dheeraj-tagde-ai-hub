@@ -1,17 +1,19 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Section } from "@/components/section";
 import { tile } from "@/lib/tints";
-import { Briefcase, Building2, FileText, Folder, MessageCircle, Sparkles, Star, Mail } from "lucide-react";
+import { Briefcase, Building2, FileText, Folder, MessageCircle, Sparkles, Star, Mail, ShieldCheck, ScrollText } from "lucide-react";
 
 const ITEMS = [
   { to: "/socilet", label: "About Socilet", desc: "My agency · ₹0 advance", icon: Building2 },
   { to: "/portfolio", label: "Portfolio", desc: "Selected work", icon: Folder },
   { to: "/reviews", label: "Client Reviews", desc: "What clients say", icon: Star },
   { to: "/services", label: "Services", desc: "Hire me", icon: Briefcase },
-  { to: "/resources", label: "Resources", desc: "Free downloads", icon: FileText },
+  { to: "/resources", label: "Resources", desc: "Guides from Socilet", icon: FileText },
   { to: "/tools", label: "AI Tools Hub", desc: "8 generators", icon: Sparkles },
   { to: "/chat", label: "AI Consultant", desc: "Ask me anything", icon: MessageCircle },
   { to: "/contact", label: "Contact", desc: "WhatsApp · Email", icon: Mail },
+  { to: "/privacy", label: "Privacy Policy", desc: "Your data", icon: ShieldCheck },
+  { to: "/terms", label: "Terms of Use", desc: "Rules & AI notice", icon: ScrollText },
 ] as const;
 
 export const Route = createFileRoute("/more")({

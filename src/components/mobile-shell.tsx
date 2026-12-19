@@ -138,6 +138,14 @@ export function MobileShell({ children }: { children: ReactNode }) {
             <MessageCircle className="h-4 w-4" /> WhatsApp me
           </a>
         </div>
+        <div className="mt-3 flex gap-4 px-1 text-xs font-medium text-muted-foreground">
+          <Link to="/privacy" className="hover:text-foreground">
+            Privacy Policy
+          </Link>
+          <Link to="/terms" className="hover:text-foreground">
+            Terms of Use
+          </Link>
+        </div>
       </aside>
 
         {/* Phones and tablets: top bar */}

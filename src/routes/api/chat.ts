@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { convertToModelMessages, streamText, type UIMessage } from "ai";
 import { createLovableAiGatewayProvider } from "@/lib/ai-gateway.server";
+import { AI_SAFETY_RULES } from "@/lib/report";
 
 const SYSTEM = `You are Dheeraj Tagde's AI consultant — a sharp, friendly expert helping users with:
 - App development (mobile + web)
@@ -35,7 +36,7 @@ export const Route = createFileRoute("/api/chat")({
         const gateway = createLovableAiGatewayProvider(key);
         const result = streamText({
           model: gateway("google/gemini-3-flash-preview"),
-          system: SYSTEM,
+          system: `${SYSTEM}\n\n${AI_SAFETY_RULES}`,
           messages: await convertToModelMessages(messages),
         });
         return result.toUIMessageStreamResponse({ originalMessages: messages });

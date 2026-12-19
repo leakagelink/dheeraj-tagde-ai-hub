@@ -3,6 +3,7 @@ import { generateText } from "ai";
 import { z } from "zod";
 import { createLovableAiGatewayProvider } from "./ai-gateway.server";
 import { AI_TOOLS } from "./data";
+import { AI_SAFETY_RULES } from "./report";
 
 const Input = z.object({
   toolId: z.string(),
@@ -23,7 +24,7 @@ export const generateWithAiTool = createServerFn({ method: "POST" })
     try {
       const { text } = await generateText({
         model: gateway("google/gemini-3-flash-preview"),
-        system: tool.systemPrompt,
+        system: `${tool.systemPrompt}\n\n${AI_SAFETY_RULES}`,
         prompt: data.prompt,
       });
       return { text };
