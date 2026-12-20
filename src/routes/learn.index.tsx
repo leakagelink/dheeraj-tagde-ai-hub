@@ -16,7 +16,7 @@ const CATEGORIES = [
   "Automation",
 ] as const;
 
-export const Route = createFileRoute("/learn")({
+export const Route = createFileRoute("/learn/")({
   head: () => ({
     meta: [
       { title: "Learning Center — Dheeraj Tagde" },

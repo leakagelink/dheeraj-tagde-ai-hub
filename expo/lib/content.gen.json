@@ -1,0 +1,858 @@
+{
+  "brand": {
+    "name": "Dheeraj Tagde",
+    "initials": "DT",
+    "tagline": "AI Automation & Vibe Coding Expert",
+    "role": "AI Automation Expert · Website & App Developer · Founder & CEO of Socilet",
+    "yearsExperience": 7,
+    "projectsDelivered": 900,
+    "happyClients": 500,
+    "countriesServed": 15,
+    "contact": {
+      "email": "hello@socilet.in",
+      "phone": "+91 93014 99921",
+      "phoneUrl": "tel:+919301499921",
+      "whatsapp": "+91 93014 99921",
+      "whatsappUrl": "https://wa.me/919301499921",
+      "websites": [
+        {
+          "label": "socilet.in",
+          "url": "https://socilet.in"
+        },
+        {
+          "label": "socilet.com",
+          "url": "https://socilet.com"
+        }
+      ],
+      "location": "Ayodhya Nagar, Bhopal, Madhya Pradesh, India",
+      "mapUrl": "https://www.google.com/maps/dir/?api=1&destination=Ayodhya+Nagar+Bhopal+Madhya+Pradesh"
+    },
+    "socials": [
+      {
+        "name": "Instagram",
+        "url": "https://www.instagram.com/xenaraadi"
+      },
+      {
+        "name": "LinkedIn",
+        "url": "https://www.linkedin.com/in/dheeraj-tagde-18b0a4250/"
+      }
+    ]
+  },
+  "socilet": {
+    "name": "Socilet",
+    "founded": 2022,
+    "city": "Bhopal, India",
+    "headline": "India's Zero-Advance Web & App Development Partner",
+    "intro": "Socilet builds websites, mobile apps, AI solutions and business software for clients in India, USA, Canada, UK and 15+ countries. Advance ₹0: see the work first, approve it, then pay.",
+    "founderStory": "Dheeraj Tagde founded Socilet in 2022 in Bhopal with a mission to remove the \"advance payment trap\" from digital services. He pioneered the Zero Advance Payment model — clients pay only after delivery and satisfaction.",
+    "quote": "We believe in our work so much that we don't ask for payment until it's complete.",
+    "stats": [
+      {
+        "value": "900+",
+        "label": "Projects delivered"
+      },
+      {
+        "value": "500+",
+        "label": "Happy clients"
+      },
+      {
+        "value": "15+",
+        "label": "Countries served"
+      },
+      {
+        "value": "₹0",
+        "label": "Advance payment"
+      }
+    ],
+    "promises": [
+      "Pay only after complete project delivery",
+      "No hidden or extra charges",
+      "Regular progress updates throughout development",
+      "Not 100% satisfied? You don't pay",
+      "Support during development and after delivery"
+    ],
+    "steps": [
+      {
+        "title": "Share your requirements",
+        "body": "Tell us about your website, app or marketing goals on WhatsApp, the form or a free call. No payment, no commitment."
+      },
+      {
+        "title": "We build with zero advance",
+        "body": "Our team designs and develops your project with regular progress updates. You pay nothing upfront."
+      },
+      {
+        "title": "Review the completed work",
+        "body": "Check every detail and request revisions until it matches your vision."
+      },
+      {
+        "title": "Pay only when satisfied",
+        "body": "Approve the work, then pay by UPI or bank transfer with a GST invoice. Post-launch support is included."
+      }
+    ],
+    "team": [
+      "SEO Expert",
+      "Web Designer",
+      "App Developer",
+      "Social Media Manager"
+    ],
+    "stack": [
+      "React",
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Laravel",
+      "PHP",
+      "MySQL",
+      "Node.js",
+      "Python",
+      "Firebase",
+      "React Native",
+      "Flutter",
+      "WordPress",
+      "OpenAI",
+      "AWS",
+      "Figma"
+    ],
+    "partners": [
+      "Easy Finance Wale",
+      "KB Global Multicommodities",
+      "AoneFX",
+      "Comnexa API",
+      "BuildMyBizOnline"
+    ]
+  },
+  "seoPackages": [
+    {
+      "id": "boost",
+      "name": "BoostStarter",
+      "links": "250+ backlinks",
+      "price": "₹8,384",
+      "delivery": "7 days",
+      "features": [
+        "100 Tier 1 backlinks",
+        "150 Tier 2 backlinks",
+        "Drip-feed strategy",
+        "E-E-A-T high authority links"
+      ]
+    },
+    {
+      "id": "rank",
+      "name": "RankRise",
+      "links": "500+ backlinks",
+      "price": "₹14,900",
+      "delivery": "14 days",
+      "features": [
+        "200 Tier 1 backlinks",
+        "300 Tier 2 backlinks",
+        "Drip-feed strategy",
+        "Priority processing"
+      ],
+      "popular": true
+    },
+    {
+      "id": "max",
+      "name": "DominanceMax",
+      "links": "750+ backlinks",
+      "price": "₹34,945",
+      "delivery": "21 days",
+      "features": [
+        "300 Tier 1 backlinks",
+        "450 Tier 2 backlinks",
+        "Priority processing",
+        "Monthly report"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "mt5-trading",
+      "title": "MetaTrader 5 Style Trading App & Manager",
+      "category": "Mobile App",
+      "summary": "Trading app with live charts, one-tap order execution, watchlists, wallet and a manager panel for brokers to manage clients, accounts and deposits. Independent demo, not an official MetaTrader product.",
+      "tech": [
+        "Live charts",
+        "Manager panel",
+        "Wallet",
+        "P&L reports"
+      ],
+      "hasIcon": false
+    },
+    {
+      "id": "erp-saas",
+      "title": "ERP SaaS Platform",
+      "category": "Software",
+      "summary": "All-in-one business ERP — inventory, billing, HR, accounts, purchase and sales with multi-branch support, GST-ready invoicing and live dashboards.",
+      "tech": [
+        "Inventory",
+        "GST billing",
+        "HR & payroll",
+        "Multi-branch"
+      ],
+      "hasIcon": false
+    },
+    {
+      "id": "jewellery-erp",
+      "title": "Custom Jewellery ERP",
+      "category": "Software",
+      "summary": "ERP for a jewellery retail and wholesale business: POS billing, store-wise inventory, godown transfers, GST reports, returns and a customer portal.",
+      "tech": [
+        "POS billing",
+        "Inventory",
+        "GST reports",
+        "Customer portal"
+      ],
+      "result": "Delivered as a zero advance payment project.",
+      "url": "https://socilet.in/case-studies/jewellery-erp",
+      "hasIcon": false
+    },
+    {
+      "id": "banking-crm",
+      "title": "Banking CRM",
+      "category": "Software",
+      "summary": "CRM for banks, NBFCs and finance companies — lead tracking, loan pipeline, KYC workflows, agent management and real-time reporting.",
+      "tech": [
+        "Lead pipeline",
+        "KYC workflow",
+        "DSA tracking",
+        "Audit logs"
+      ],
+      "hasIcon": false
+    },
+    {
+      "id": "martigo",
+      "title": "Martigo Grocery Delivery App",
+      "category": "Mobile App",
+      "summary": "Quick-commerce grocery platform with three apps: customer ordering, delivery rider and vendor store panel. Built in English and Hindi.",
+      "tech": [
+        "Customer app",
+        "Rider app",
+        "Vendor app",
+        "Order tracking"
+      ],
+      "hasIcon": false
+    },
+    {
+      "id": "chartsikho",
+      "title": "ChartSikho Stock Market Learning App",
+      "category": "Mobile App",
+      "summary": "Education app with live classes, webinars, recorded courses and PDF eBooks, membership plans, referral program and English/Hindi switch.",
+      "tech": [
+        "Live classes",
+        "Courses",
+        "eBooks",
+        "Bilingual"
+      ],
+      "hasIcon": false
+    },
+    {
+      "id": "dsa-loan",
+      "title": "DSA Loan App",
+      "category": "Mobile App",
+      "summary": "App for DSA loan agents — lead capture, customer documents and KYC, loan status tracking and commission payouts in one place.",
+      "tech": [
+        "Lead capture",
+        "KYC",
+        "Loan tracking",
+        "Payouts"
+      ],
+      "hasIcon": false
+    },
+    {
+      "id": "dsa-loan-pro",
+      "title": "DSA Business Loan App",
+      "category": "Mobile App",
+      "summary": "Advanced business-loan DSA app with multi-lender support, eligibility checks, team management and partner performance dashboards.",
+      "tech": [
+        "Multi-lender",
+        "Eligibility check",
+        "Team management"
+      ],
+      "hasIcon": false
+    },
+    {
+      "id": "tradevirt",
+      "title": "TradeVirt: Paper Trading",
+      "category": "Mobile App",
+      "summary": "Practice stock & crypto trading with virtual money. Build portfolios and test strategies without risking a rupee.",
+      "tech": [
+        "Android",
+        "Finance"
+      ],
+      "result": "1K+ downloads on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=online.tradevirt.app",
+      "hasIcon": true
+    },
+    {
+      "id": "talkora",
+      "title": "Talkora: Chat & Video Calls",
+      "category": "Mobile App",
+      "summary": "Social app to discover people, connect one-on-one and talk over chat, voice and video calls.",
+      "tech": [
+        "Android",
+        "Social"
+      ],
+      "result": "1K+ downloads on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=in.talkora.app",
+      "hasIcon": true
+    },
+    {
+      "id": "noir-files",
+      "title": "Noir Files: Detective Game",
+      "category": "Mobile App",
+      "summary": "Crime investigation game where you find clues, interrogate suspects and catch killers.",
+      "tech": [
+        "Android",
+        "Game"
+      ],
+      "result": "100+ downloads on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.noir.files.game",
+      "hasIcon": true
+    },
+    {
+      "id": "hello-aisha",
+      "title": "Hello Aisha: Real Human Chat",
+      "category": "Mobile App",
+      "summary": "A real-human chat app — no bots, just genuine one-on-one conversations.",
+      "tech": [
+        "Android",
+        "Social"
+      ],
+      "result": "100+ downloads on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=online.helloaisha.app",
+      "hasIcon": true
+    },
+    {
+      "id": "synctogether",
+      "title": "SyncTogether: Watch Party",
+      "category": "Mobile App",
+      "summary": "Private shared rooms to watch YouTube together, share music queues, study with your group and chat in real time.",
+      "tech": [
+        "Android",
+        "Entertainment"
+      ],
+      "result": "50+ downloads on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.synctogether.com",
+      "hasIcon": true
+    },
+    {
+      "id": "recorded-fear",
+      "title": "Recorded Fear: Ghost Hunt Horror",
+      "category": "Mobile App",
+      "summary": "Hunt ghosts across 50 spooky levels with night vision, hidden clues and jump scares.",
+      "tech": [
+        "Android",
+        "Game"
+      ],
+      "result": "10+ downloads on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.recordedfear.app",
+      "hasIcon": true
+    },
+    {
+      "id": "quickdial",
+      "title": "QuickDial Ahilyanagar: Local Services",
+      "category": "Mobile App",
+      "summary": "Local services directory — find electricians, plumbers, AC repair and movers, and contact them by phone or WhatsApp.",
+      "tech": [
+        "Android",
+        "Business"
+      ],
+      "result": "10+ downloads on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.dialquickahilyanagar.com",
+      "hasIcon": true
+    },
+    {
+      "id": "turfchalo",
+      "title": "TurfChalo: Book Sports Turfs",
+      "category": "Mobile App",
+      "summary": "Find and book cricket, futsal, badminton and other sports turfs across Madhya Pradesh by date and time.",
+      "tech": [
+        "Android",
+        "Sports"
+      ],
+      "result": "10+ downloads on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.turfchalo.app",
+      "hasIcon": true
+    },
+    {
+      "id": "stone-labyrinth",
+      "title": "Stone Labyrinth: Maze Puzzle",
+      "category": "Mobile App",
+      "summary": "Escape handcrafted 3D stone mazes by finding clues, avoiding fake gates and beating the clock.",
+      "tech": [
+        "Android",
+        "Game"
+      ],
+      "url": "https://play.google.com/store/apps/details?id=com.mazeescape.game",
+      "hasIcon": true
+    },
+    {
+      "id": "socilet-affiliate",
+      "title": "Socilet Affiliate & Resell",
+      "category": "Mobile App",
+      "summary": "Refer or resell Socilet services, share your referral link and track offers, projects and earnings.",
+      "tech": [
+        "Android",
+        "Business"
+      ],
+      "url": "https://play.google.com/store/apps/details?id=in.socilet.affiliate",
+      "hasIcon": true
+    },
+    {
+      "id": "socilet-app",
+      "title": "Socilet: App & Web Development",
+      "category": "Mobile App",
+      "summary": "Socilet's own app for zero advance app and website development, project tracking and direct support.",
+      "tech": [
+        "Android",
+        "Business"
+      ],
+      "url": "https://play.google.com/store/apps/details?id=com.socilet.app",
+      "hasIcon": true
+    },
+    {
+      "id": "carbonvisit",
+      "title": "Carbon Visit: Home Services",
+      "category": "Mobile App",
+      "summary": "Book trusted electricians, plumbers, cleaning, car washing and other home services at your doorstep.",
+      "tech": [
+        "Android",
+        "Home Services"
+      ],
+      "url": "https://play.google.com/store/apps/details?id=com.carbonvisit.app",
+      "hasIcon": true
+    },
+    {
+      "id": "school-erp",
+      "title": "Multi-branch School ERP",
+      "category": "Software",
+      "summary": "Single ERP with role-based access for admin, teachers, accountants and parents, replacing separate Excel files across 4 branches.",
+      "tech": [
+        "Laravel 11",
+        "MySQL",
+        "Blade"
+      ],
+      "result": "Fee collection time cut by 70% · 2,800 parents onboarded",
+      "hasIcon": false
+    },
+    {
+      "id": "real-estate-crm",
+      "title": "Real Estate CRM & Lead Router",
+      "category": "Software",
+      "summary": "Automatic lead capture from 6 ad channels, round-robin assignment and WhatsApp follow-up reminders.",
+      "tech": [
+        "Laravel",
+        "Redis Queues",
+        "WhatsApp API"
+      ],
+      "result": "Lead response under 3 minutes · 38% more site visits booked",
+      "hasIcon": false
+    },
+    {
+      "id": "b2b-portal",
+      "title": "B2B Wholesale Ordering Portal",
+      "category": "Software",
+      "summary": "Dealer login with tiered price lists, credit limits, GST invoices and order tracking.",
+      "tech": [
+        "Laravel",
+        "MySQL",
+        "Razorpay"
+      ],
+      "result": "Order errors down 90% · 400+ dealers onboarded",
+      "hasIcon": false
+    },
+    {
+      "id": "clinic",
+      "title": "Clinic Appointment & Billing System",
+      "category": "Software",
+      "summary": "Slot-based booking, digital prescriptions, billing and daily collection reports.",
+      "tech": [
+        "PHP 8",
+        "MySQL",
+        "SMS Gateway"
+      ],
+      "result": "Waiting time down 45% · 9,000+ appointments handled",
+      "hasIcon": false
+    },
+    {
+      "id": "lms",
+      "title": "Coaching Institute LMS",
+      "category": "Software",
+      "summary": "Batch-wise LMS with secured video access, test series, results and fee payments.",
+      "tech": [
+        "Laravel",
+        "Cloudinary",
+        "Razorpay"
+      ],
+      "result": "1,600 students enrolled · fees collected 100% online",
+      "hasIcon": false
+    },
+    {
+      "id": "aimehendi.in",
+      "title": "AI Mehendi",
+      "category": "AI Project",
+      "summary": "AI & automation product · aimehendi.in",
+      "tech": [],
+      "url": "https://aimehendi.in/",
+      "hasIcon": false
+    },
+    {
+      "id": "imageutility.in",
+      "title": "Image Utility",
+      "category": "AI Project",
+      "summary": "AI & automation product · imageutility.in",
+      "tech": [],
+      "url": "https://imageutility.in/",
+      "hasIcon": false
+    },
+    {
+      "id": "aiautomationtools.in",
+      "title": "AI Automation Tools",
+      "category": "AI Project",
+      "summary": "AI & automation product · aiautomationtools.in",
+      "tech": [],
+      "url": "https://aiautomationtools.in/",
+      "hasIcon": false
+    },
+    {
+      "id": "blogautomationpro.in",
+      "title": "Blog Automation Pro",
+      "category": "Automation",
+      "summary": "Blog automation product · blogautomationpro.in",
+      "tech": [],
+      "url": "https://blogautomationpro.in/",
+      "hasIcon": false
+    },
+    {
+      "id": "aiseseekho.in",
+      "title": "AI Se Seekho",
+      "category": "Automation",
+      "summary": "Automated blogging site · aiseseekho.in",
+      "tech": [],
+      "url": "https://aiseseekho.in/",
+      "hasIcon": false
+    },
+    {
+      "id": "healthandayurvedatips.com",
+      "title": "Health and Ayurveda Tips",
+      "category": "Automation",
+      "summary": "Automated blogging site · healthandayurvedatips.com",
+      "tech": [],
+      "url": "https://healthandayurvedatips.com/",
+      "hasIcon": false
+    },
+    {
+      "id": "loansalahkaar.com",
+      "title": "Loan Salahkaar",
+      "category": "Automation",
+      "summary": "Automated blogging site · loansalahkaar.com",
+      "tech": [],
+      "url": "https://loansalahkaar.com/",
+      "hasIcon": false
+    },
+    {
+      "id": "aonefx.in",
+      "title": "AoneFX",
+      "category": "Website",
+      "summary": "Trading platform website · aonefx.in",
+      "tech": [],
+      "url": "https://aonefx.in/",
+      "hasIcon": false
+    },
+    {
+      "id": "growfxtrade.com",
+      "title": "Grow FX Trade",
+      "category": "Website",
+      "summary": "Trading platform website · growfxtrade.com",
+      "tech": [],
+      "url": "https://growfxtrade.com/",
+      "hasIcon": false
+    },
+    {
+      "id": "tradixofx.com",
+      "title": "Tradixo FX",
+      "category": "Website",
+      "summary": "Trading platform website · tradixofx.com",
+      "tech": [],
+      "url": "https://tradixofx.com/",
+      "hasIcon": false
+    },
+    {
+      "id": "vaultiq.in",
+      "title": "VaultIQ",
+      "category": "Website",
+      "summary": "Trading platform website · vaultiq.in",
+      "tech": [],
+      "url": "https://vaultiq.in/",
+      "hasIcon": false
+    },
+    {
+      "id": "kbglobalmulticommodities.com",
+      "title": "KB Global Multicommodities",
+      "category": "Website",
+      "summary": "Business website · kbglobalmulticommodities.com",
+      "tech": [],
+      "url": "https://kbglobalmulticommodities.com/",
+      "hasIcon": false
+    },
+    {
+      "id": "kbglobalfincon.com",
+      "title": "KB Global Fincon",
+      "category": "Website",
+      "summary": "Business website · kbglobalfincon.com",
+      "tech": [],
+      "url": "https://kbglobalfincon.com/",
+      "hasIcon": false
+    },
+    {
+      "id": "easyfinancewale.com",
+      "title": "Easy Finance Wale",
+      "category": "Website",
+      "summary": "Business website · easyfinancewale.com",
+      "tech": [],
+      "url": "https://easyfinancewale.com/",
+      "hasIcon": false
+    },
+    {
+      "id": "globalcareer365.in",
+      "title": "Global Career 365",
+      "category": "Website",
+      "summary": "Business website · globalcareer365.in",
+      "tech": [],
+      "url": "https://globalcareer365.in/",
+      "hasIcon": false
+    },
+    {
+      "id": "nexovation.in",
+      "title": "Nexovation",
+      "category": "Website",
+      "summary": "Business website · nexovation.in",
+      "tech": [],
+      "url": "https://nexovation.in/",
+      "hasIcon": false
+    },
+    {
+      "id": "devaxi.in",
+      "title": "Devaxi",
+      "category": "Website",
+      "summary": "Business website · devaxi.in",
+      "tech": [],
+      "url": "https://devaxi.in/",
+      "hasIcon": false
+    },
+    {
+      "id": "digiguest.co.in",
+      "title": "DigiGuest",
+      "category": "Website",
+      "summary": "Business website · digiguest.co.in",
+      "tech": [],
+      "url": "https://digiguest.co.in/",
+      "hasIcon": false
+    },
+    {
+      "id": "karnatakagingerintr.in",
+      "title": "Karnataka Ginger",
+      "category": "Website",
+      "summary": "Business website · karnatakagingerintr.in",
+      "tech": [],
+      "url": "https://karnatakagingerintr.in/",
+      "hasIcon": false
+    },
+    {
+      "id": "navbharatfertilizer.com",
+      "title": "Navbharat Fertilizer",
+      "category": "Website",
+      "summary": "Business website · navbharatfertilizer.com",
+      "tech": [],
+      "url": "https://navbharatfertilizer.com/",
+      "hasIcon": false
+    },
+    {
+      "id": "gigmint.online",
+      "title": "GigMint",
+      "category": "Website",
+      "summary": "Social media & MLM platform · gigmint.online",
+      "tech": [],
+      "url": "https://gigmint.online/",
+      "hasIcon": false
+    },
+    {
+      "id": "sharebuzz.fun",
+      "title": "ShareBuzz",
+      "category": "Website",
+      "summary": "Social media & MLM platform · sharebuzz.fun",
+      "tech": [],
+      "url": "https://sharebuzz.fun/",
+      "hasIcon": false
+    },
+    {
+      "id": "kidsbundle.xyz",
+      "title": "Kids Bundle",
+      "category": "Website",
+      "summary": "Landing page · kidsbundle.xyz",
+      "tech": [],
+      "url": "https://kidsbundle.xyz/",
+      "hasIcon": false
+    },
+    {
+      "id": "aistudentaccessprogram.in",
+      "title": "AI Student Access",
+      "category": "Website",
+      "summary": "Landing page · aistudentaccessprogram.in",
+      "tech": [],
+      "url": "https://aistudentaccessprogram.in/",
+      "hasIcon": false
+    },
+    {
+      "id": "buildmybizonline.in",
+      "title": "Build My Biz Online",
+      "category": "Website",
+      "summary": "Landing page · buildmybizonline.in",
+      "tech": [],
+      "url": "https://buildmybizonline.in/",
+      "hasIcon": false
+    },
+    {
+      "id": "100businessideas.in",
+      "title": "100 Business Ideas",
+      "category": "Website",
+      "summary": "Landing page · 100businessideas.in",
+      "tech": [],
+      "url": "https://100businessideas.in/",
+      "hasIcon": false
+    }
+  ],
+  "services": [
+    {
+      "id": "website-dev",
+      "title": "Website Development",
+      "startingAt": "₹15,000",
+      "description": "Custom, ecommerce and redesign projects with React, Laravel/PHP and WordPress.",
+      "deliverables": [
+        "Custom design",
+        "Responsive layout",
+        "SEO optimized",
+        "Fast loading"
+      ]
+    },
+    {
+      "id": "mobile-app",
+      "title": "Mobile App Development",
+      "description": "Native and cross-platform iOS & Android apps with React Native and Flutter.",
+      "deliverables": [
+        "Native & cross-platform",
+        "User-friendly UI",
+        "Performance optimized",
+        "Ongoing support"
+      ]
+    },
+    {
+      "id": "ai-solutions",
+      "title": "AI Solutions & Automation",
+      "description": "AI spokesperson videos, custom AI chatbots and business process automation.",
+      "deliverables": [
+        "AI spokesperson",
+        "Custom AI chatbots",
+        "Business automation",
+        "Multiple languages"
+      ]
+    },
+    {
+      "id": "laravel-php",
+      "title": "Laravel & PHP Development",
+      "startingAt": "₹18,000",
+      "description": "CRMs, ERPs, booking portals, marketplaces and SaaS dashboards. Legacy PHP fixes from ₹8,000.",
+      "deliverables": [
+        "Full source code with Git access",
+        "Admin panel with roles & permissions",
+        "Deployment & SSL setup",
+        "30 days free bug-fix support"
+      ]
+    },
+    {
+      "id": "business-listing",
+      "title": "Business Profile Listing",
+      "description": "Get listed across major platforms to boost local visibility and reach.",
+      "deliverables": [
+        "Google Business optimization",
+        "Local directories",
+        "Social platforms",
+        "Review management"
+      ]
+    },
+    {
+      "id": "seo-backlinks",
+      "title": "SEO & Backlinks",
+      "startingAt": "₹8,384",
+      "description": "Tier 1 and Tier 2 backlink packages with white hat link building.",
+      "deliverables": [
+        "Tier 1 & Tier 2 backlinks",
+        "Drip-feed strategy",
+        "E-E-A-T authority links",
+        "Monthly reports"
+      ]
+    },
+    {
+      "id": "digital-marketing",
+      "title": "Digital Marketing & Social Media",
+      "description": "Social media management, Google Ads and SEO content marketing.",
+      "deliverables": [
+        "Profile optimization",
+        "Custom content creation",
+        "Content calendar & scheduling",
+        "Google Ads PPC"
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "t1",
+      "name": "Rajesh Kumar",
+      "role": "CEO, TechSolutions — USA",
+      "quote": "Their zero advance payment website development model gave us complete confidence. Socilet delivered a custom website for our startup that exceeded expectations — and we only paid after delivery."
+    },
+    {
+      "id": "t2",
+      "name": "Priya Sharma",
+      "role": "Founder, StyleHub — UK",
+      "quote": "I was skeptical about the work first, pay later web design model, but Socilet proved their commitment. Our e-commerce website is performing brilliantly with great SEO optimization!"
+    },
+    {
+      "id": "t3",
+      "name": "Amit Patel",
+      "role": "Marketing Director, FoodDelight — Canada",
+      "quote": "We hired Socilet for mobile app development with no upfront cost. The React Native app they built for our restaurant is flawless. Perfect for startups with budget constraints."
+    },
+    {
+      "id": "t4",
+      "name": "Sunita Verma",
+      "role": "Owner, Beauty Salon — Australia",
+      "quote": "Socilet's Google business listing optimization service and local SEO transformed our online presence. More customers found our salon within weeks. Their no advance payment model is truly risk-free."
+    }
+  ],
+  "videoReviews": [
+    {
+      "id": "g57bSleJEEY",
+      "title": "Zero advance website development",
+      "portrait": true
+    },
+    {
+      "id": "_8s-7gSdT5E",
+      "title": "App development with no upfront cost",
+      "portrait": true
+    },
+    {
+      "id": "4oogYX-_a38",
+      "title": "Custom website design for a startup",
+      "portrait": true
+    },
+    {
+      "id": "Rz6PVUtVYks",
+      "title": "Pay after delivery web design",
+      "portrait": true
+    },
+    {
+      "id": "_A-NDWDF9aE",
+      "title": "Risk-free website development"
+    }
+  ]
+}

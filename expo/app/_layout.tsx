@@ -91,7 +91,12 @@ export default function RootLayout() {
                       headerShown: false,
                       ...platformStackOptions,
                     }}
-                  />
+                  >
+                    <Stack.Screen name="(tabs)" />
+                    <Stack.Screen name="socilet" options={{ headerShown: true, title: "About Socilet", headerBackTitle: "Back" }} />
+                    <Stack.Screen name="privacy" options={{ headerShown: true, title: "Privacy Policy", headerBackTitle: "Back" }} />
+                    <Stack.Screen name="terms" options={{ headerShown: true, title: "Terms of Use", headerBackTitle: "Back" }} />
+                  </Stack>
                 </ExpandHost>
                 <ToastHost />
               </ThemeProvider>

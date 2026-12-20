@@ -13,7 +13,7 @@ export type ChatThread = {
 
 const THREADS_KEY = "dt.chat.threads";
 
-export const Route = createFileRoute("/chat")({
+export const Route = createFileRoute("/chat/")({
   head: () => ({
     meta: [
       { title: "AI Consultant Chat — Dheeraj Tagde" },

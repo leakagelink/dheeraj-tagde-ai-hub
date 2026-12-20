@@ -1,13 +1,17 @@
 {
   "expo": {
-    "name": "Dheeraj Tagde AI Hub",
+    "name": "Dheeraj Tagde",
     "slug": "pa228ca0c3ec944baa7701c98c33dc04f",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
     "scheme": "pa228ca0c3ec944baa7701c98c33dc04f",
-    "platforms": ["ios", "android", "web"],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
     "ios": {
       "supportsTablet": false,
       "requireFullScreen": true,

@@ -18,7 +18,7 @@ import {
 import { readLocal } from "@/lib/storage";
 import { useEffect, useState } from "react";
 
-export const Route = createFileRoute("/tools")({
+export const Route = createFileRoute("/tools/")({
   head: () => ({
     meta: [
       { title: "AI Tools Hub — Dheeraj Tagde" },

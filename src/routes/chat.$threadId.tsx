@@ -21,7 +21,7 @@ import { Logo } from "@/components/logo";
 import { AiNotice, ReportAiAnswer } from "@/components/ai-notice";
 import { ArrowLeft, MessageSquare } from "lucide-react";
 import { readLocal, writeLocal } from "@/lib/storage";
-import type { ChatThread } from "./chat";
+import type { ChatThread } from "./chat.index";
 
 const THREADS_KEY = "dt.chat.threads";
 
