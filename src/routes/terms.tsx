@@ -9,12 +9,12 @@ export const Route = createFileRoute("/terms")({
       {
         name: "description",
         content:
-          "Rules for using the Dheeraj Tagde app, its AI tools and AI Consultant, and how service prices and quotes work.",
+          "Rules for using the Dheeraj Tagde app, and how service prices and quotes work.",
       },
       { property: "og:title", content: "Terms of Use — Dheeraj Tagde" },
       {
         property: "og:description",
-        content: "Rules for using this app, its AI tools and how quotes work.",
+        content: "Rules for using this app and how quotes work.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
@@ -25,48 +25,17 @@ export const Route = createFileRoute("/terms")({
 
 function Terms() {
   return (
-    <LegalPage title="Terms of Use" updated="19 December 2026">
+    <LegalPage title="Terms of Use" updated="23 December 2026">
       <LegalSection heading="About this app">
         <p>
           This is the personal brand app of {BRAND.name}, Founder &amp; CEO of Socilet. It shows
-          his work and services and offers free AI tools and guides. By using the app you agree
+          his work and services and offers free guides. By using the app you agree
           to these terms.
         </p>
       </LegalSection>
 
-      <LegalSection heading="AI tools and AI Consultant">
-        <ul>
-          <li>
-            Answers are written by an AI model, not by {BRAND.name} personally. They can be
-            wrong, incomplete or out of date.
-          </li>
-          <li>
-            They are general information, not legal, financial, medical or other professional
-            advice. Check important details before you act on them.
-          </li>
-          <li>
-            Business names and domain names suggested by the tools are not checked for
-            availability or trademarks. Check them yourself before you use one.
-          </li>
-          <li>
-            Cost and timeline figures from the AI are rough estimates, not a quote from Socilet.
-          </li>
-        </ul>
-      </LegalSection>
-
       <LegalSection heading="Fair use">
-        <p>
-          Don't use the AI tools to create content that is illegal, hateful, sexual, violent,
-          harassing or meant to deceive people, and don't try to break or overload the app.
-        </p>
-      </LegalSection>
-
-      <LegalSection heading="Reporting a bad answer">
-        <p>
-          Every AI answer has a Report button. Use it, or write to{" "}
-          <a href={`mailto:${BRAND.contact.email}`}>{BRAND.contact.email}</a>, when an answer is
-          offensive, harmful or misleading. We review reports and fix the tool where needed.
-        </p>
+        <p>Don't try to break or overload the app, and don't copy its content to mislead people.</p>
       </LegalSection>
 
       <LegalSection heading="Services, prices and quotes">

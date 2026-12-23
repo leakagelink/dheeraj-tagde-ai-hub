@@ -84,14 +84,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "description",
         content:
-          "Personal app of Dheeraj Tagde — AI automation expert, app & website developer, founder of Socilet. Free AI tools, tutorials, portfolio and direct consulting.",
+          "Personal app of Dheeraj Tagde — AI automation expert, app & website developer, founder of Socilet. Tutorials, portfolio and direct consulting.",
       },
       { name: "author", content: "Dheeraj Tagde" },
       { property: "og:title", content: "Dheeraj Tagde — AI Automation & App Developer" },
       {
         property: "og:description",
         content:
-          "Free AI tools, tutorials, portfolio and direct consulting from Dheeraj Tagde.",
+          "Tutorials, portfolio and direct consulting from Dheeraj Tagde.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

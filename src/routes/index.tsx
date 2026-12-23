@@ -17,7 +17,6 @@ import {
   Lightbulb,
   Mail,
   MessageCircle,
-  MessageSquare,
   Pause,
   Play,
   Quote,
@@ -35,12 +34,12 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Dheeraj Tagde, Founder & CEO of Socilet. Zero advance web & app development, AI tools, portfolio and consulting.",
+          "Dheeraj Tagde, Founder & CEO of Socilet. Zero advance web & app development, portfolio, guides and consulting.",
       },
       { property: "og:title", content: "Dheeraj Tagde — AI Automation & Vibe Coding Expert" },
       {
         property: "og:description",
-        content: "AI tools, tutorials, portfolio and direct consulting.",
+        content: "Tutorials, portfolio and direct consulting.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
@@ -66,8 +65,6 @@ const DAILY_IDEAS = [
 ];
 
 const SHORTCUTS = [
-  { to: "/tools", label: "AI Tools", icon: Sparkles },
-  { to: "/chat", label: "AI Chat", icon: MessageSquare },
   { to: "/portfolio", label: "Portfolio", icon: Folder },
   { to: "/services", label: "Services", icon: Briefcase },
   { to: "/learn", label: "Learn", icon: BookOpen },
@@ -177,7 +174,7 @@ function Home() {
 
       {/* Shortcuts */}
       <section aria-label="Shortcuts" className="px-4 pt-5 sm:px-6 lg:px-8">
-        <ul className="grid grid-cols-4 gap-2.5 sm:gap-3 lg:grid-cols-8">
+        <ul className="grid grid-cols-3 gap-2.5 sm:gap-3 lg:grid-cols-6">
           {SHORTCUTS.map((s, i) => {
             const Icon = s.icon;
             return (

@@ -20,13 +20,8 @@ import { Route as ServicesRouteImport } from './routes/services'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as SociletRouteImport } from './routes/socilet'
 import { Route as TermsRouteImport } from './routes/terms'
-import { Route as ApiChatRouteImport } from './routes/api/chat'
-import { Route as ChatIndexRouteImport } from './routes/chat.index'
-import { Route as ChatThreadIdRouteImport } from './routes/chat.$threadId'
 import { Route as LearnIndexRouteImport } from './routes/learn.index'
 import { Route as LearnSlugRouteImport } from './routes/learn.$slug'
-import { Route as ToolsIndexRouteImport } from './routes/tools.index'
-import { Route as ToolsToolIdRouteImport } from './routes/tools.$toolId'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -83,21 +78,6 @@ const TermsRoute = TermsRouteImport.update({
   path: '/terms',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ApiChatRoute = ApiChatRouteImport.update({
-  id: '/api/chat',
-  path: '/api/chat',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ChatIndexRoute = ChatIndexRouteImport.update({
-  id: '/chat/',
-  path: '/chat/',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ChatThreadIdRoute = ChatThreadIdRouteImport.update({
-  id: '/chat/$threadId',
-  path: '/chat/$threadId',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const LearnIndexRoute = LearnIndexRouteImport.update({
   id: '/learn/',
   path: '/learn/',
@@ -106,16 +86,6 @@ const LearnIndexRoute = LearnIndexRouteImport.update({
 const LearnSlugRoute = LearnSlugRouteImport.update({
   id: '/learn/$slug',
   path: '/learn/$slug',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ToolsIndexRoute = ToolsIndexRouteImport.update({
-  id: '/tools/',
-  path: '/tools/',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ToolsToolIdRoute = ToolsToolIdRouteImport.update({
-  id: '/tools/$toolId',
-  path: '/tools/$toolId',
   getParentRoute: () => rootRouteImport,
 } as any)
 
@@ -131,13 +101,8 @@ export interface FileRoutesByFullPath {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/socilet': typeof SociletRoute
   '/terms': typeof TermsRoute
-  '/api/chat': typeof ApiChatRoute
-  '/chat/$threadId': typeof ChatThreadIdRoute
   '/learn/$slug': typeof LearnSlugRoute
-  '/tools/$toolId': typeof ToolsToolIdRoute
-  '/chat/': typeof ChatIndexRoute
   '/learn/': typeof LearnIndexRoute
-  '/tools/': typeof ToolsIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -151,13 +116,8 @@ export interface FileRoutesByTo {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/socilet': typeof SociletRoute
   '/terms': typeof TermsRoute
-  '/api/chat': typeof ApiChatRoute
-  '/chat/$threadId': typeof ChatThreadIdRoute
   '/learn/$slug': typeof LearnSlugRoute
-  '/tools/$toolId': typeof ToolsToolIdRoute
-  '/chat': typeof ChatIndexRoute
   '/learn': typeof LearnIndexRoute
-  '/tools': typeof ToolsIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -172,13 +132,8 @@ export interface FileRoutesById {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/socilet': typeof SociletRoute
   '/terms': typeof TermsRoute
-  '/api/chat': typeof ApiChatRoute
-  '/chat/$threadId': typeof ChatThreadIdRoute
   '/learn/$slug': typeof LearnSlugRoute
-  '/tools/$toolId': typeof ToolsToolIdRoute
-  '/chat/': typeof ChatIndexRoute
   '/learn/': typeof LearnIndexRoute
-  '/tools/': typeof ToolsIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -194,13 +149,8 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/socilet'
     | '/terms'
-    | '/api/chat'
-    | '/chat/$threadId'
     | '/learn/$slug'
-    | '/tools/$toolId'
-    | '/chat/'
     | '/learn/'
-    | '/tools/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -214,13 +164,8 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/socilet'
     | '/terms'
-    | '/api/chat'
-    | '/chat/$threadId'
     | '/learn/$slug'
-    | '/tools/$toolId'
-    | '/chat'
     | '/learn'
-    | '/tools'
   id:
     | '__root__'
     | '/'
@@ -234,13 +179,8 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/socilet'
     | '/terms'
-    | '/api/chat'
-    | '/chat/$threadId'
     | '/learn/$slug'
-    | '/tools/$toolId'
-    | '/chat/'
     | '/learn/'
-    | '/tools/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -255,13 +195,8 @@ export interface RootRouteChildren {
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   SociletRoute: typeof SociletRoute
   TermsRoute: typeof TermsRoute
-  ApiChatRoute: typeof ApiChatRoute
-  ChatThreadIdRoute: typeof ChatThreadIdRoute
   LearnSlugRoute: typeof LearnSlugRoute
-  ToolsToolIdRoute: typeof ToolsToolIdRoute
-  ChatIndexRoute: typeof ChatIndexRoute
   LearnIndexRoute: typeof LearnIndexRoute
-  ToolsIndexRoute: typeof ToolsIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -343,27 +278,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TermsRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/api/chat': {
-      id: '/api/chat'
-      path: '/api/chat'
-      fullPath: '/api/chat'
-      preLoaderRoute: typeof ApiChatRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/chat/': {
-      id: '/chat/'
-      path: '/chat'
-      fullPath: '/chat/'
-      preLoaderRoute: typeof ChatIndexRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/chat/$threadId': {
-      id: '/chat/$threadId'
-      path: '/chat/$threadId'
-      fullPath: '/chat/$threadId'
-      preLoaderRoute: typeof ChatThreadIdRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/learn/': {
       id: '/learn/'
       path: '/learn'
@@ -376,20 +290,6 @@ declare module '@tanstack/react-router' {
       path: '/learn/$slug'
       fullPath: '/learn/$slug'
       preLoaderRoute: typeof LearnSlugRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/tools/': {
-      id: '/tools/'
-      path: '/tools'
-      fullPath: '/tools/'
-      preLoaderRoute: typeof ToolsIndexRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/tools/$toolId': {
-      id: '/tools/$toolId'
-      path: '/tools/$toolId'
-      fullPath: '/tools/$toolId'
-      preLoaderRoute: typeof ToolsToolIdRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
@@ -407,13 +307,8 @@ const rootRouteChildren: RootRouteChildren = {
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   SociletRoute: SociletRoute,
   TermsRoute: TermsRoute,
-  ApiChatRoute: ApiChatRoute,
-  ChatThreadIdRoute: ChatThreadIdRoute,
   LearnSlugRoute: LearnSlugRoute,
-  ToolsToolIdRoute: ToolsToolIdRoute,
-  ChatIndexRoute: ChatIndexRoute,
   LearnIndexRoute: LearnIndexRoute,
-  ToolsIndexRoute: ToolsIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

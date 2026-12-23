@@ -45,7 +45,7 @@ function Privacy() {
   }
 
   return (
-    <LegalPage title="Privacy Policy" updated="19 December 2026">
+    <LegalPage title="Privacy Policy" updated="23 December 2026">
       <LegalSection heading="Who we are">
         <p>
           This app is run by {BRAND.name}, Founder &amp; CEO of Socilet, {BRAND.contact.location}.
@@ -72,22 +72,9 @@ function Privacy() {
         </p>
       </LegalSection>
 
-      <LegalSection heading="AI tools and AI Consultant">
-        <p>
-          What you type into an AI tool or the AI Consultant is sent to our server and passed to
-          our AI provider (Lovable AI, using a Google Gemini model) to write the answer. We don't
-          keep a copy of it on our server. Please don't type personal, financial or confidential
-          information there.
-        </p>
-        <p>
-          Every AI answer has a Report button. It opens an email to us with that answer attached,
-          and it is sent only if you send the email.
-        </p>
-      </LegalSection>
-
       <LegalSection heading="What is saved on your device">
         <p>
-          Your chats, saved AI results, bookmarked articles and light or dark mode choice are
+          Your bookmarked articles and light or dark mode choice are
           saved only in this app's storage on your device. They are not sent to us.
         </p>
         <Button variant="outline" onClick={clearSaved} className="mt-1 h-11 rounded-xl">

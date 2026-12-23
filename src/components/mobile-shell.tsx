@@ -9,9 +9,7 @@ import {
   LayoutGrid,
   Mail,
   MessageCircle,
-  MessageSquare,
   Moon,
-  Sparkles,
   Star,
   Sun,
 } from "lucide-react";
@@ -23,16 +21,14 @@ import { BRAND } from "@/lib/brand";
 
 const TABS = [
   { to: "/", label: "Home", icon: Home },
-  { to: "/tools", label: "Tools", icon: Sparkles },
+  { to: "/portfolio", label: "Work", icon: Folder },
   { to: "/learn", label: "Learn", icon: BookOpen },
-  { to: "/chat", label: "Chat", icon: MessageSquare },
+  { to: "/services", label: "Services", icon: Briefcase },
   { to: "/more", label: "More", icon: LayoutGrid },
 ] as const;
 
 const SIDE_LINKS = [
   { to: "/", label: "Home", icon: Home },
-  { to: "/tools", label: "AI Tools", icon: Sparkles },
-  { to: "/chat", label: "AI Consultant", icon: MessageSquare },
   { to: "/learn", label: "Learning Center", icon: BookOpen },
   { to: "/portfolio", label: "Portfolio", icon: Folder },
   { to: "/services", label: "Services", icon: Briefcase },
@@ -79,7 +75,6 @@ function ThemeToggle({ className }: { className?: string }) {
 
 export function MobileShell({ children }: { children: ReactNode }) {
   const pathname = useRouterState({ select: (s) => s.location.pathname });
-  const isChatThread = /^\/chat\/[^/]+/.test(pathname);
 
   return (
     <div className="min-h-screen lg:pl-72">
@@ -168,7 +163,7 @@ export function MobileShell({ children }: { children: ReactNode }) {
 
       <div className="mx-auto flex min-h-[calc(100dvh-4rem)] w-full max-w-3xl flex-col lg:min-h-screen lg:max-w-6xl">
 
-        <main className={cn("flex-1", isChatThread ? "" : "pb-28 lg:pb-12 lg:pt-2")}>
+        <main className={"flex-1 pb-28 lg:pb-12 lg:pt-2"}>
           {children}
         </main>
       </div>
