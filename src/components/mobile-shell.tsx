@@ -163,13 +163,13 @@ export function MobileShell({ children }: { children: ReactNode }) {
 
       <div className="mx-auto flex min-h-[calc(100dvh-4rem)] w-full max-w-3xl flex-col lg:min-h-screen lg:max-w-6xl">
 
-        <main className={"flex-1 pb-28 lg:pb-12 lg:pt-2"}>
+        <main className="flex-1 pb-28 lg:pb-12 lg:pt-2">
           {children}
         </main>
       </div>
 
       {/* Phones and tablets: floating tab bar */}
-      {!isChatThread && (
+      {
         <nav
           aria-label="Tabs"
           className="pointer-events-none fixed inset-x-0 bottom-0 z-30 px-3 lg:hidden"
@@ -199,7 +199,7 @@ export function MobileShell({ children }: { children: ReactNode }) {
             })}
           </ul>
         </nav>
-      )}
+      }
       <Toaster position="top-center" />
     </div>
   );
