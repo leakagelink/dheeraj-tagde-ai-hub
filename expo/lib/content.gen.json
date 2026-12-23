@@ -854,5 +854,86 @@
       "id": "_A-NDWDF9aE",
       "title": "Risk-free website development"
     }
+  ],
+  "articles": [
+    {
+      "slug": "lovable-ai-starter",
+      "title": "Build a production app on Lovable in one afternoon",
+      "category": "Lovable AI Tutorials",
+      "readTime": "6 min",
+      "excerpt": "The opinionated workflow I use to ship landing pages, dashboards and AI tools without yak-shaving.",
+      "body": [
+        "Most people treat Lovable like a toy. It isn't. With the right prompt structure, you get a serious React + TanStack codebase that any senior dev can extend.",
+        "The trick is to start with a tight visual direction and one data model. Don't ask for 'an app for everything'. Ask for one screen done well.",
+        "From there, layer cloud, auth and integrations one capability at a time. Ship, then add."
+      ]
+    },
+    {
+      "slug": "claude-projects-system",
+      "title": "My Claude Projects setup for client work",
+      "category": "Claude Tips",
+      "readTime": "5 min",
+      "excerpt": "How I keep brand voice, codebase snippets and design tokens consistent across every Claude conversation.",
+      "body": [
+        "Claude Projects shines when you give it a persistent context. I keep three files in every project: brand voice, tech stack and 'how we ship'.",
+        "Voice files are short — under 300 words. The more you write, the less Claude listens.",
+        "I review the project context every two weeks. Anything that hasn't been useful gets cut."
+      ]
+    },
+    {
+      "slug": "cursor-keyboard-flow",
+      "title": "Cursor AI: the keyboard flow that doubled my speed",
+      "category": "Cursor AI Tips",
+      "readTime": "4 min",
+      "excerpt": "Five shortcuts and one rule that turned Cursor from a fancy autocomplete into a real pair.",
+      "body": [
+        "Ctrl+K for inline edits. Ctrl+L for chat. Ctrl+I for agent. Everything else is noise.",
+        "Rule of thumb: if I'm describing a change in plain English, that change happens through Cursor. If I'm clicking, I'm doing it wrong."
+      ]
+    },
+    {
+      "slug": "chatgpt-prompt-templates",
+      "title": "Seven ChatGPT prompt templates I reuse every week",
+      "category": "ChatGPT Tips",
+      "readTime": "7 min",
+      "excerpt": "Battle-tested prompts for landing pages, cold emails, app specs and more.",
+      "body": [
+        "A good prompt has four parts: role, context, task, constraints. Skip any and you'll get mush.",
+        "I keep all prompts in a single doc and version them like code. The best prompt this month becomes the default next month."
+      ]
+    },
+    {
+      "slug": "n8n-vs-make",
+      "title": "n8n vs. Make: when to use which (real client examples)",
+      "category": "Automation",
+      "readTime": "8 min",
+      "excerpt": "After 40+ client automations, here's my decision tree.",
+      "body": [
+        "Make for non-technical clients who need a visual story. n8n when we self-host or need real code nodes.",
+        "If the workflow handles money or PII, default to n8n on your own infra. Period."
+      ]
+    },
+    {
+      "slug": "rn-vs-flutter-2026",
+      "title": "React Native vs. Flutter in 2026",
+      "category": "App Development",
+      "readTime": "6 min",
+      "excerpt": "What I tell founders who ask which to pick.",
+      "body": [
+        "Pick the one your team will actually finish. Boring answer, true answer.",
+        "If you're hiring web devs, React Native. If you have C++/Dart background, Flutter. The performance gap is no longer the deciding factor."
+      ]
+    },
+    {
+      "slug": "ai-tutorials-fundamentals",
+      "title": "AI for builders: the only fundamentals you need",
+      "category": "AI Tutorials",
+      "readTime": "9 min",
+      "excerpt": "Tokens, embeddings, tools, agents — explained the way I wish someone had explained them to me.",
+      "body": [
+        "Everything in an LLM is just text in, text out. Embeddings are 'how close is this text to that text'. Tools are 'let the model call a function'. Agents are tools in a loop.",
+        "That's it. The rest is engineering."
+      ]
+    }
   ]
 }

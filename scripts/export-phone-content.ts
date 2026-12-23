@@ -2,7 +2,7 @@
 // Run from the project root after changing src/lib/data.ts, brand.ts or socilet.ts: bun scripts/export-phone-content.ts
 import { mkdir, writeFile } from "node:fs/promises";
 import { BRAND } from "../src/lib/brand";
-import { PROJECTS, SERVICES, TESTIMONIALS, VIDEO_REVIEWS } from "../src/lib/data";
+import { ARTICLES, PROJECTS, SERVICES, TESTIMONIALS, VIDEO_REVIEWS } from "../src/lib/data";
 import { SEO_PACKAGES, SOCILET } from "../src/lib/socilet";
 
 const origin = process.env["ASSET_ORIGIN"] ?? "http://localhost:8080";
@@ -21,7 +21,7 @@ for (const p of PROJECTS) {
   }
   projects.push({ ...rest, hasIcon });
 }
-const content = { brand: BRAND, socilet: SOCILET, seoPackages: SEO_PACKAGES, projects, services: SERVICES, testimonials: TESTIMONIALS, videoReviews: VIDEO_REVIEWS };
+const content = { brand: BRAND, socilet: SOCILET, seoPackages: SEO_PACKAGES, projects, services: SERVICES, testimonials: TESTIMONIALS, videoReviews: VIDEO_REVIEWS, articles: ARTICLES };
 await writeFile("expo/lib/content.gen.json", JSON.stringify(content, null, 2) + "\n");
 await writeFile(
   "expo/lib/icons.gen.ts",

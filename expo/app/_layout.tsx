@@ -93,6 +93,7 @@ export default function RootLayout() {
                     }}
                   >
                     <Stack.Screen name="(tabs)" />
+                    <Stack.Screen name="learn/[slug]" options={{ headerShown: true, title: "", headerBackTitle: "Learn" }} />
                     <Stack.Screen name="socilet" options={{ headerShown: true, title: "About Socilet", headerBackTitle: "Back" }} />
                     <Stack.Screen name="privacy" options={{ headerShown: true, title: "Privacy Policy", headerBackTitle: "Back" }} />
                     <Stack.Screen name="terms" options={{ headerShown: true, title: "Terms of Use", headerBackTitle: "Back" }} />
