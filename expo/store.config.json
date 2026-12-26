@@ -1,0 +1,33 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "info": {
+      "en-US": {
+        "title": "Dheeraj Tagde: AI & Apps",
+        "subtitle": "Guides, services and WhatsApp ",
+        "description": "Meet the founder behind Socilet and get practical help with AI tools, app building and automation.\n\nThis app is your direct line to Dheeraj Tagde, Founder & CEO of Socilet. Browse the services on offer, read short guides, and start a conversation whenever you are ready.\n\nWhat you can do:\n\n- Read short guides on AI tools, app building and automation\n- Look through the services Socilet provides\n- Ask a question or message on WhatsApp in a tap\n- Read about Socilet, its privacy policy and its terms of use\n\nHave a project in mind? Send a message on WhatsApp and talk it through, with no advance payment required to get started.",
+        "keywords": [
+          "automation",
+          "founder",
+          "business",
+          "development",
+          "builder",
+          "startup",
+          "tutorial",
+          "consulting",
+          "chatbot"
+        ],
+        "promoText": ""
+      }
+    }
+  },
+  "play": {
+    "info": {
+      "en-US": {
+        "title": "Dheeraj Tagde: AI & Apps",
+        "shortDescription": "Short guides on AI tools, app building and automation from the Socilet founder.",
+        "fullDescription": "Dheeraj Tagde is the Founder & CEO of Socilet, and this app brings his work together in one place. It is built for anyone who wants clear, practical help with AI tools, app building and automation.\n\nLearn at your own pace\nThe Learn section offers short guides on AI tools, app building and automation. Each guide is brief and easy to follow, so you can pick up something useful in a few minutes.\n\nExplore the services\nThe Services section describes what Socilet can do for you. If something catches your eye, you can ask about it on WhatsApp straight from the screen.\n\nTalk to the founder directly\nPrefer a conversation to a contact form? Message on WhatsApp in one tap to discuss an idea, ask a question or plan a project. The app highlights that there is no advance payment needed to get started.\n\nLearn more about Socilet\nThe Contact section includes an About page for the company, along with its Privacy Policy and Terms of Use, so you know who you are dealing with and how your information is handled.\n\nWho it is for\n- Business owners exploring automation\n- Founders planning to build an app\n- Learners curious about AI tools\n- Anyone who wants a quick answer from a real person\n\nInstall the app to read the guides, browse the services and start a chat whenever it suits you."
+      }
+    }
+  }
+}
