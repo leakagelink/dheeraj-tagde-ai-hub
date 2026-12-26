@@ -31,7 +31,8 @@
       "expo-font"
     ],
     "android": {
-      "package": "app.dheerajtagdeaihub.mkwscn"
+      "package": "app.dheerajtagdeaihub.mkwscn",
+      "versionCode": 2
     }
   }
 }
