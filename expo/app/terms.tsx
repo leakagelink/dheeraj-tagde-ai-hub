@@ -1,5 +1,10 @@
+import { Platform } from "react-native";
+
 import { Doc, DocSection, P } from "@/components/app/doc";
 import { brand } from "@/lib/content";
+
+// The app store links exist only off iOS (Apple guideline 2.3.10), so iOS does not list that store.
+const STORE = Platform.OS === "ios" ? "" : "Google Play, ";
 
 export default function TermsScreen() {
   return (
@@ -20,13 +25,13 @@ export default function TermsScreen() {
       </DocSection>
       <DocSection heading="Portfolio and reviews">
         <P>
-          Projects, client reviews and figures come from Socilet's own work and websites. App names, logos, Google Play
-          and YouTube are trademarks of their owners.
+          Projects, client reviews and figures come from Socilet's own work and websites. App names, logos and YouTube
+          are trademarks of their owners.
         </P>
       </DocSection>
       <DocSection heading="Links to other services">
         <P>
-          The app links to WhatsApp, Google Play, YouTube, Instagram, LinkedIn, Google Maps and Socilet's websites. Those
+          The app links to WhatsApp, {STORE}YouTube, Instagram, LinkedIn, Google Maps and Socilet's websites. Those
           services have their own terms.
         </P>
       </DocSection>

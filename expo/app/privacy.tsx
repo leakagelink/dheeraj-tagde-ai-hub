@@ -1,5 +1,10 @@
+import { Platform } from "react-native";
+
 import { Doc, DocSection, P } from "@/components/app/doc";
 import { brand } from "@/lib/content";
+
+// The app store links exist only off iOS (Apple guideline 2.3.10), so iOS does not list that store.
+const STORE = Platform.OS === "ios" ? "" : "Google Play, ";
 
 export default function PrivacyScreen() {
   return (
@@ -28,7 +33,7 @@ export default function PrivacyScreen() {
       </DocSection>
       <DocSection heading="Other services the app opens or loads">
         <P>
-          Client review pictures load from YouTube, and a review plays on YouTube. Links open Google Play, Google Maps,
+          Client review pictures load from YouTube, and a review plays on YouTube. Links open {STORE}Google Maps,
           Instagram, LinkedIn, socilet.in and socilet.com. Those services receive your device's request and follow their
           own privacy policies.
         </P>

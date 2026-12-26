@@ -1,7 +1,7 @@
 import { Image } from "expo-image";
 import { SymbolView } from "expo-symbols";
 import { useMemo, useState } from "react";
-import { FlatList, Pressable, ScrollView, View } from "react-native";
+import { FlatList, Platform, Pressable, ScrollView, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { Row, SectionTitle, useTabInsets } from "@/components/app/screen";
@@ -14,6 +14,8 @@ import { useThemeColors } from "@/lib/theme";
 
 const KINDS = ["All", "Mobile App", "Website", "Software", "AI Project", "Automation"] as const;
 const STORE_APPS = content.projects.filter((p) => p.hasIcon && p.url);
+// Apple rejects apps that name or link to another mobile platform (guideline 2.3.10): on iOS the shelf only shows the apps.
+const LINK_TO_STORE = Platform.OS !== "ios";
 const FACTS = [
   { value: `${brand.projectsDelivered}+`, label: "projects" },
   { value: `${brand.happyClients}+`, label: "clients" },
@@ -73,13 +75,14 @@ export default function WorkScreen() {
         </View>
       </View>
 
-      <SectionTitle className="pt-group">Apps on Google Play</SectionTitle>
+      <SectionTitle className="pt-group">Apps we built</SectionTitle>
       <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: 20, gap: 16 }}>
         {STORE_APPS.map((p) => (
           <Pressable
             key={p.id}
-            accessibilityRole="link"
-            accessibilityLabel={`${p.title} on Google Play`}
+            disabled={!LINK_TO_STORE}
+            accessibilityRole={LINK_TO_STORE ? "link" : "image"}
+            accessibilityLabel={LINK_TO_STORE ? `Open ${p.title}` : p.title}
             onPress={() => p.url && open(p.url)}
             className="w-[84px] active:opacity-70"
           >
